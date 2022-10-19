@@ -1,7 +1,7 @@
 * [Home](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki)
 * System Specification
-    * [System Requirements Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Requirements-Specification)
-    * [System Architecture Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Architecture-Specification)
+    * [Software Requirements Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Requirements-Specification)
+    * [Software Architecture Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Architecture-Specification)
 * Module Documentation
 * System Testing
     * [System Test Plan](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Test-Plan)
