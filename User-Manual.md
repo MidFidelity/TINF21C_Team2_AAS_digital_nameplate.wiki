@@ -1,5 +1,8 @@
 ### Table of Contents
-- [1 Introduction]()
+- [1 Introduction](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#1-introduction)
+- [2 Installation](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#2-installation)
+- [3 Graphical User Interface](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#3-graphical-user-interface)
+- [4 License](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#4-license)
 
 # Changelog
 | Version | Date | Author | Comment |
