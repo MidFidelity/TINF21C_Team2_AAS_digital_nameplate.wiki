@@ -25,7 +25,7 @@
 ## 3.4 Download Namepalte
 ***
 # 4 Copyright
-MIT License
+**MIT License**
 
 Copyright &copy; 2022 Mika Kuge, Maris Koch, Erika Zhang, Adrian Khairi, Sophie Kirschner, Janin Ahlemeyer
 
