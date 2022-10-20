@@ -6,6 +6,7 @@
 
 # Changelog
 | Version | Date | Author | Comment |
+| ------- | ---- | ------ | ------- |
 | 1.0 | 20.10.2022 | Maris Koch | Created User Manual |
 
 ***
