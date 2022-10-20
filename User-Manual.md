@@ -7,7 +7,7 @@
 # Changelog
 | Version | Date | Author | Comment |
 | ------- | ---- | ------ | ------- |
-| V 1.0 | 20.10.2022 | Maris Koch | Created User Manual |
+| 1.0 | 20.10.2022 | Maris Koch | Created User Manual |
 
 ***
 # 1 Introduction
