@@ -21,7 +21,16 @@
 ***
 # 2 Installation
 ## 2.1 Software Requirements
+To make a server-sided installation, the requirements are:
+- a working server, able to serve a HTML file
+- the latest release of the software
+
+To access the nameplate generator as a user, the requirements are:
+- a state of the art browser, e.g. Firefox or Edge
+
 ## 2.1 Installation Process
+The nameplate generator is a single-page application with no backend. For installation, only the frontend needs to be served to the user. To install the nameplate generator on a server, download the latest release. Unpack the `.zip` file. The operating server needs to serve the `index.html` file on the desired route. If a user now accesses the website through its browser via the server address, the nameplate generator is served up and is ready to be used.
+
 ***
 # 3 Graphical User Interface
 ## 3.1 Start Page
