@@ -31,23 +31,31 @@ If the server is reachable the user will be forwarded to the asset list.
 
 **Image of start page, highlight on search bar**
 
-
 The dark-/light mode switch toggles the website between a dark- and a light design.
 
 **Image of start page in dark mode and image of start page in light mode**
 
-The standard forward and backward arrows of the browser work to go back and forth.
+**The standard forward and backward arrows of the browser work to go back and forth.**
 
 ## 3.2 Asset List
 
-After the user inserted an address for a reachable AASX server into the search bar and started the fetching, it will be forwarded to the asset list. The user will be presented a table of all the available assets on the given server. For each entry in the table, there will be the name of the asset displayed.  
+After the user inserted an address for a reachable AASX server into the search bar and started the fetching, it will be forwarded to the asset list. The user will be presented a list of all the available assets on the given server. For each entry in the table, there will be the name of the asset displayed. At the top of the asset list is a search bar, which allows the user to search for a specific asset. When clicked on an asset, the user is forwarded to the asset information.
 
 **With the backward arrow, the user gets back to the start page**
 
 **Image of asset list from server admin-shell-io.com**
 
 ## 3.3 Asset Information
+
+In the asset information view, the user is presented all the information for the chosen asset. **This includes all the information that will be displayed in the nameplate and further information stored in the asset.** In the asset information view, there is the possibility for the user to download the generated nameplate for the asset.
+
+**Image of BoschPrecisionPSK from admin-shell-io.com - It is a complete asset**
+
 ## 3.4 Download Namepalte
+There are two download buttons available in the asset view for the user. One downloads the namepalte for the opened asset in `*.svg` file format, the other one downloads the nameplate in `*.png` file format. The user has the possibility to decide, whether he wants the full information in the QR-Code or just the link, forwarding the user to the asset information by the manufacturer. Choosing the reduced information in the QR-Code is useful, when the physical machine of the asset is small and therefore needs a small nameplate.
+
+**Example of download buttons**
+
 ***
 # 4 Copyright
 **MIT License**
