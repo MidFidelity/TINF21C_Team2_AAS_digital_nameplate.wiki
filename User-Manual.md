@@ -1,5 +1,5 @@
 ### Table of Contents
-- [1 Introduction](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#1-introduction)
+- [1 Introduction](#introduction)
   - [1.1 Overview](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#11-overview)
   - [1.2 Glossary](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#12-glossary)
 - [2 Installation](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual#2-installation)
@@ -15,14 +15,37 @@
 # 1 Introduction
 ## 1.1 Overview
 ## 1.2 Glossary
+- **AAS** - asset administration shell
+- **AASX** - file format to store an asset
+- **[AASX server]** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 ***
 # 2 Installation
 ## 2.1 Software Requirements
 ## 2.1 Installation Process
 ***
 # 3 Graphical User Interface
-## 3.1 Startpage
+## 3.1 Start Page
+The start page is the entry point for the user. Here it will be introduced into the central control element for the beginning of the workflow, the search bar. In the search bar, the user has to enter the server address of the [AASX server](https://github.com/admin-shell-io/aasx-server) it wishes to get the available assets from. To start the process of fetching data, the user has to press `ENTER` or **click the search icon**. **If the server is not reachable, the user will be notified.** 
+
+If the server is reachable the user will be forwarded to the asset list.
+
+**Image of start page, highlight on search bar**
+
+
+The dark-/light mode switch toggles the website between a dark- and a light design.
+
+**Image of start page in dark mode and image of start page in light mode**
+
+The standard forward and backward arrows of the browser work to go back and forth.
+
 ## 3.2 Asset List
+
+After the user inserted an address for a reachable AASX server into the search bar and started the fetching, it will be forwarded to the asset list. The user will be presented a table of all the available assets on the given server. For each entry in the table, there will be the name of the asset displayed.  
+
+**With the backward arrow, the user gets back to the start page**
+
+**Image of asset list from server admin-shell-io.com**
+
 ## 3.3 Asset Information
 ## 3.4 Download Namepalte
 ***
@@ -42,3 +65,5 @@ The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
 The software is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with the software or the use or other dealings in the software.
+
+[AASX server]: https://github.com/admin-shell-io/aasx-server
