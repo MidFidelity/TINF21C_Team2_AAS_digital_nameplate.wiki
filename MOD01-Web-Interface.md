@@ -69,7 +69,24 @@ The web interface presents the data to the user. On entering the server address 
 ```
 From this data, the web interface generates the asset list. In every list entry, the asset name is listed. When clicking on an asset to enter the asset information view, the web interface sets off that data fetching for the chosen asset. It transfers the name of the asset and the server address to MOD02, which fetches the asset from the server. The `Nameplate` submodel ist then passed to MOD03, which extracts the valid information out of the asset that shall be displayed. The data is returned in JSON. The following return format by MOD03 is required for correct display by the web interface:
 ```json
+{
+  "assetName": "Bosch_PrecisionModulePSK",
+  "manufacturerName": "Bosch Rexroth AG",
+  "physicalAddress": {
+    "countryCode": "DE",
+    "cityTown": "Lohr am Main",
+    "zipCode": "97816",
+    "street": "Zum Eisengießer 1"
+  },
+  "serialNumber": "1012160102010001",
+  "batchNumber": "00000",
+  "manufacturerProductDesignation": "Precision Module PSK",
+  "productCountryOfOrigin": "US",
+  "yearOfConstruction": "2019",
+  "fullNameplate": {
 
+  }
+}
 ```
 
 ### Notes:
