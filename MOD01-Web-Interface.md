@@ -67,7 +67,10 @@ The web interface presents the data to the user. On entering the server address 
   ]
 }
 ```
-From this data, the web interface generates the asset list. In every list entry, the asset name is listed.
+From this data, the web interface generates the asset list. In every list entry, the asset name is listed. When clicking on an asset to enter the asset information view, the web interface sets off that data fetching for the chosen asset. It transfers the name of the asset and the server address to MOD02, which fetches the asset from the server. The `Nameplate` submodel ist then passed to MOD03, which extracts the valid information out of the asset that shall be displayed. The data is returned in JSON. The following return format by MOD03 is required for correct display by the web interface:
+```json
+
+```
 
 ### Notes:
 - click on asset
@@ -79,7 +82,7 @@ From this data, the web interface generates the asset list. In every list entry,
 
 
 # 5 Design
-This three step workflow is depicted in the following images. **These are UI-Sketches**
+This three step workflow is depicted in the following images. **These are UI-Sketches. Final UI images will follow.**
 
 ### Start page in light mode:
 <img src="https://user-images.githubusercontent.com/95174106/197570879-e97b4680-198e-4874-957a-d6156b438b26.PNG" alt="start page in light mode" width="800">
