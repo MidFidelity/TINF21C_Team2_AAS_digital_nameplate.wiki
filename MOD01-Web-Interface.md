@@ -111,7 +111,7 @@ This three step workflow, start page - asset list - asset view, is depicted in t
 <img src="https://user-images.githubusercontent.com/95174106/197570902-7be11bda-b934-404b-a8d0-357b4ffc3a1d.PNG" alt="asset information with nameplate download" width="800">
 
 ## 5.1 Risk
-
+The front end is based on the opensource library [React](https://github.com/facebook/react). It has been created by Meta (formerly known as Facebook) and is published under the MIT license. This allows our team to use the library for our own purposes and to change it if needed. If Meta decided to change the license to a copyright, that would either cause license costs for the web interface or the GUI needs to be recode with a different library or framework, e.g. Angular. However, due to the great publicity of React and it having a serious opensource competitor under the MIT license, [Angular](https://github.com/angular/angular) by Google, the risk of React changing its license to a copyright can be classified as low.
 
 # 6 Implementation
 
