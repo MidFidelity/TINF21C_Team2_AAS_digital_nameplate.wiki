@@ -3,6 +3,7 @@
     * [Software Requirements Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Requirements-Specification)
     * [Software Architecture Specification](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Architecture-Specification)
 * Module Documentation
+    * [MOD01 Web Interface](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD01-Web-Interface)
 * System Testing
     * [System Test Plan](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Test-Plan)
     * [System Test Report](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/System-Test-Report)
