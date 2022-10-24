@@ -10,6 +10,8 @@
   - [5.1 Risk](#51-risk)
 - [6 Implementation](#6-implementation)
 - [7 Module Tests](#7-module-tests)
+  - [7.1 Module Test Plan](#71-module-test-plan)
+  - [7.2 Module Test Report](#72-module-test-report)
 - [8 Summary](#8-summary)
 - [9 Appendix](#9-appendix)
 
@@ -42,6 +44,8 @@
 
 
 # 7 Module Tests
+## 7.1 Module Test Plan
+## 7.2 Module Test Report
 
 
 # 8 Summary
