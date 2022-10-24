@@ -35,21 +35,6 @@ The user has the choice between dark- and light mode. The modes can be switched 
 
 The user experience is based on a three stage workflow. The user enters the nameplate generator on the start page. Here, the search bar is present to enter the aasx server address, a `Home` button which always gives the user the possibility to return to the start page, a `About` button providing extra information around the application and a `GitHub` button, which leads to the GitHub repository of the application. After inserting the server address of the aasx server, of which the assets will be loaded, the user gets forwarded to the asset list. This list displays all assets that the server provides. The user has the ability to search through the asset list by using the search bar at the top of the page. The user now has to choose one asset by clicking it. After having chosen an asset, the user gets forwarded to the specific asset information. In this screen, the user gets offered specific information saved in the asset to download the nameplate in `.png` or `.svg` format.
 
-This three step workflow is depicted in the following images. **These are UI-Sketches**
-<!--
-### Start page in light mode:
-<img src="https://user-images.githubusercontent.com/95174106/197570879-e97b4680-198e-4874-957a-d6156b438b26.PNG" alt="start page in light mode" width="800">
-
-### Start page in dark mode:
-<img src="https://user-images.githubusercontent.com/95174106/197570916-8ce5b276-8f54-4102-b8f5-74dc97fb17d3.PNG" alt="start page in dark mode" width="800">
-
-### Asset list:
-<img src="https://user-images.githubusercontent.com/95174106/197570896-7be0bc57-4cc3-46b3-aaef-53428d8a3dde.PNG" alt="asset list" width="800">
-
-### Asset information with nameplate download:
-<img src="https://user-images.githubusercontent.com/95174106/197570902-7be11bda-b934-404b-a8d0-357b4ffc3a1d.PNG" alt="asset information with nameplate download" width="800">
--->
-
 ## 3.2 Requirements
 ### REQ1 Responsive and Compatible GUI
 It is required that the nameplate generator can be used on a desktop computer, tablet and cellphone. When switching devices, the usability and comfort during usage should not be compromised in any way by the screen size. The Web interface needs to adapt dynamically to the conditions provided by the user.
@@ -65,21 +50,51 @@ The user needs to be able to preview the nameplate before downloading it.
 The application needs to be user-friendly. That means that the usage of the application should be self-explanatory and bugs caused by incorrect usage shall be avoided. The color scheme must be pleasant to the eye.
 
 ## 3.3 Module Context
-The web interface presents the data to the user. On entering the server address and initializing the fetch by clicking the search icon, the data from the aasx Server is requested by MOD02. The response is an array of strings. This data is refined by MOD03 by parsing it into JSON using regular expressions. The required format for the display is:
+The web interface presents the data to the user. On entering the server address and initializing the fetch by clicking the search icon, the data from the aasx Server is requested by MOD02. The response is an array of strings. This data is refined by MOD03 by parsing it into JSON using regular expressions. The required return format for the web interface by MOD03 for the display is:
 ```json
-
+{
+  "aaslist": [
+    {
+      "name": "<name1>",
+      "iri": "<iri1>",
+      "url": "<url1>"
+    },
+    {
+      "name": "<name2>",
+      "iri": "<iri2>",
+      "url": "<url2>"
+    }
+  ]
+}
 ```
+From this data, the web interface generates the asset list. In every list entry, the asset name is listed.
 
-
-This data is then returned to the web interface. which generates the asset list out of it. In every list entry, the assetname is listed.
-
-This module interoperates with the modules MOD03 and MOD04. 
+**
+- click on asset
+- data durch MOD2 und MOD3 
+- darstellung.
+**
 
 # 4 Analysis
 
 
 # 5 Design
+This three step workflow is depicted in the following images. **These are UI-Sketches**
+
+### Start page in light mode:
+<img src="https://user-images.githubusercontent.com/95174106/197570879-e97b4680-198e-4874-957a-d6156b438b26.PNG" alt="start page in light mode" width="800">
+
+### Start page in dark mode:
+<img src="https://user-images.githubusercontent.com/95174106/197570916-8ce5b276-8f54-4102-b8f5-74dc97fb17d3.PNG" alt="start page in dark mode" width="800">
+
+### Asset list:
+<img src="https://user-images.githubusercontent.com/95174106/197570896-7be0bc57-4cc3-46b3-aaef-53428d8a3dde.PNG" alt="asset list" width="800">
+
+### Asset information with nameplate download:
+<img src="https://user-images.githubusercontent.com/95174106/197570902-7be11bda-b934-404b-a8d0-357b4ffc3a1d.PNG" alt="asset information with nameplate download" width="800">
+
 ## 5.1 Risk
+
 
 # 6 Implementation
 
