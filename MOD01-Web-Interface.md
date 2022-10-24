@@ -69,11 +69,11 @@ The web interface presents the data to the user. On entering the server address 
 ```
 From this data, the web interface generates the asset list. In every list entry, the asset name is listed.
 
-**
+### Notes:
 - click on asset
 - data durch MOD2 und MOD3 
 - darstellung.
-**
+
 
 # 4 Analysis
 
