@@ -39,6 +39,9 @@ A nameplate shall be generated for the asset chosen by the user with the accordi
 
 ## 3.3 Module Context
 When a user chooses an asset from the asset list, MOD02 requests the `nameplate` submodel of the asset from the aasx server, of which the address was inserted on the start page. MOD02 then refines the data and brings it into the desired format this module works with and of which the nameplate can be generated. The required return format by MOD02 for this module is:
+
+**NOT COMPLETE AT THE MOMENT, WILL BE COMPLETED IN THE FUTURE**
+
 ```json
 {
   "assetName": "Bosch_PrecisionModulePSK",
@@ -70,14 +73,36 @@ The nameplate needs to meet the following requirements:
 - serial- and batchnumber
 - country of origin
 - year of construction
-- markings
+- markings:
   - CE
   - AEC
   - CCC
-  - Ex or IEC Ex (secondary only for explosion proof devices)
+  - Ex or IEC Ex (secondary only for explosive-proof devices)
+  - calibration- and metrology
+  - crossed out garbage can
+  - UL, FM, CSA
+  - FCC (for radio devices)
+  - radioactivity
+  - RCM
+  - DNV-GL, LR, ABS (for ship equipment)
+- for electrical equipment:
+  - supply voltage, frequency range, power and input current
+  - connection parts
+  - possibly special notes on the power supply
+- for explosive-proof devices:
+  - guideline 2014/34/EU: device group, category, area of ​​application, type of protection, certificate identification number
+  - IEC Ex: type of protection, device protection level, certificate identification number
+  - North America: class, division, group, protection type
+- pressure devices (guideline 2014/68/EU):
+  - upper and lower limit values ​​for temperature and pressure
+  - pressure volume/nominal diameter
+  - test pressure with date, response pressure of the safety device
+  - fluid group
+
 
 # 5 Design
 ## 5.1 Risk
+
 
 # 6 Implementation
 
