@@ -40,8 +40,26 @@ A nameplate shall be generated for the asset chosen by the user with the accordi
 ## 3.3 Module Context
 When a user chooses an asset from the asset list, MOD02 requests the `nameplate` submodel of the asset from the aasx server, of which the address was inserted on the start page. MOD02 then refines the data and brings it into the desired format this module works with and of which the nameplate can be generated. The required return format by MOD02 for this module is:
 ```json
+{
+  "assetName": "Bosch_PrecisionModulePSK",
+  "manufacturerName": "Bosch Rexroth AG",
+  "physicalAddress": {
+    "countryCode": "DE",
+    "cityTown": "Lohr am Main",
+    "zipCode": "97816",
+    "street": "Zum Eisengießer 1"
+  },
+  "serialNumber": "1012160102010001",
+  "batchNumber": "00000",
+  "manufacturerProductDesignation": "Precision Module PSK",
+  "productCountryOfOrigin": "US",
+  "yearOfConstruction": "2019",
+  "fullNameplate": {
 
+  }
+}
 ```
+
 
 # 4 Analysis
 
