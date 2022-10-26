@@ -18,7 +18,8 @@
 # Changelog
 | Version | Date | Author | Comment |
 | ------- | ---- | ------ | ------- |
-| 1.0 | 25.10.2022 | Maris Koch | Chapters 1-5 |
+| 1.0 | 25.10.2022 | Maris Koch | Chapters 1 |
+| 1.1 | 26.10.2022 | Maris Koch | Chapter 2-5|
 
 ***
 
