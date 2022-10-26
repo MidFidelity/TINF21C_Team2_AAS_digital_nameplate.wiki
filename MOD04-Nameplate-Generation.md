@@ -102,7 +102,7 @@ The nameplate needs to meet the following requirements:
 
 # 5 Design
 ## 5.1 Risk
-
+The specifications of the nameplate are based on DIN norms that are still in review. The states of these norms, that this software is based on, can change on publication. Hence, some reworking might be required in the future, when the final versions are released. 
 
 # 6 Implementation
 
