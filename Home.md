@@ -1,7 +1,7 @@
 # Welcome to the Digital Namplate wiki!
 
 ## About
-The AAS Digital Nameplate Generator can be used to generate type plates as well as QR codes for the information of a chosen asset and download the data as SVG or PNG format.
+The AAS Digital Nameplate Generator can be used to generate nameplates as well as QR codes for the information of a chosen asset and download the data as SVG or PNG format.
 
 This project is a product of the course "Software Engineering" at Baden-Wuerttemberg Cooperative State University (DHBW) Stuttgart. Under supervision by Markus Rentschler and Christian Holder. 
 
