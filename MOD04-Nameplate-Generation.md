@@ -23,17 +23,25 @@
 ***
 
 # 1 Scope
-This module focuses on generating the Nameplate for an asset chosen by the user. The generated nameplate is complying to the DIN standards for nameplates and QR-Codes. The nameplate includes all necessary information and can be downloaded in `.png` and `.svg` format. The download is available in the asset view for the chosen asset.
+This module focuses on generating the nameplate for an asset chosen by the user. The generated nameplate is complying to the DIN standards for nameplates and QR-Codes. The nameplate includes all necessary information and can be downloaded in `.png` and `.svg` format. The download is available in the asset view for the chosen asset.
 
 # 2 Glossary
 
 
 # 3 Module Requirements
 ## 3.1 User View
-When the user enters the asset view for a chosen asset, the option to download the nameplate shall be visible. The realization of the download dialog is done in MOD01 and is part of the asset view. The user shall have to choice to choose whether the QR-Code on the nameplate 
+When the user enters the asset view for a chosen asset, the option to download the nameplate shall be visible. The realization of the download dialog is done in MOD01 and is part of the asset view. The user shall be able to choose whether the QR-Code on the nameplate shall contain the full information specified by the DIN norm or just the link forwarding the user to the asset information by the manufacturer. Choosing to only have the reference to the manufacturer can be useful when working with physically small devices, where a large QR-Code would have to be printed to small to be scanned reliably.
 ## 3.2 Requirements
-## 3.3 Module Context
+### REQ6 QR-Code generator
+There shall be a QR-Code on the nameplate. This QR-Code contains either information about the manufacturer, the product and safety of use or just a reference to the asset information by the manufacturer. Which information the QR-Code shall contain has to be chosen by the user.
+### REQ7 Nameplate Generation
+A nameplate shall be generated for the asset chosen by the user with the according QR-Code (full information or just link) and necessary information on it.
 
+## 3.3 Module Context
+When a user chooses an asset from the asset list, MOD02 requests the `nameplate` submodel of the asset from the aasx server, of which the address was inserted on the start page. MOD02 then refines the data and brings it into the desired format this module works with and of which the nameplate can be generated. The required return format by MOD02 for this module is:
+```json
+
+```
 
 # 4 Analysis
 
