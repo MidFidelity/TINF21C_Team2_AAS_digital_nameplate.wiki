@@ -59,10 +59,22 @@ When a user chooses an asset from the asset list, MOD02 requests the `nameplate`
   }
 }
 ```
+This is an example with the asset `Bosch_PrecisionModulePSK` from the public aasx server `https://admin-shell-io.com/51411/`.
 
+The download menu is realized in MOD01 as part of the asset view.
 
 # 4 Analysis
-
+The nameplate needs to meet the following requirements:
+- manufacturer name and -address
+- product name and -type
+- serial- and batchnumber
+- country of origin
+- year of construction
+- markings
+  - CE
+  - AEC
+  - CCC
+  - Ex or IEC Ex (secondary only for explosion proof devices)
 
 # 5 Design
 ## 5.1 Risk
