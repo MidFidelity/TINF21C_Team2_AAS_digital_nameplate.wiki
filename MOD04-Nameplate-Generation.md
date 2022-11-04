@@ -27,7 +27,9 @@
 This module focuses on generating the nameplate for an asset chosen by the user. The generated nameplate is complying to the DIN standards for nameplates and QR-Codes. The nameplate includes all necessary information and can be downloaded in `.png` and `.svg` format. The download is available in the asset view for the chosen asset.
 
 # 2 Glossary
-
+- **AAS** - asset administration shell
+- **AASX** - file format to store an asset
+- **[AASX server](https://github.com/admin-shell-io/aasx-server)** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
 # 3 Module Requirements
 ## 3.1 User View
