@@ -18,11 +18,12 @@
 # Changelog
 | Version | Date | Author | Comment |
 | ------- | ---- | ------ | ------- |
+| 1.0 | 04.11.2022 | Maris Koch | Chapter 1 |
 
 ***
 
 # 1 Scope
-
+This module focuses on requesting the needed data from a chosen AASX server and refining it into a form, which the web interface and the nameplate generation can work with.
 
 # 2 Glossary
 - **AAS** - asset administration shell
@@ -31,7 +32,16 @@
 
 # 3 Module Requirements
 ## 3.1 User View
+The user does not see much of this module. It works in the back end. Grasps of the work of this module can be seen in the asset view. The data depicted for the chosen asset is based on the filtering of this module on the raw data returned by the AASX server.
 ## 3.2 Requirements
+### REQ4 Search Functionality
+When the user enters a server address for an AASX server on the start page, this module requests all the necessary data to depict the asset list and the asset view. It is important, that this module can work with any ASSX server. No addresses or similar data must be hardcoded.
+### REQ6 QR-code Generator
+This module must provide a function, that puts all necessary information for the QR-code in one string. This string is used in MOD03 where the QR-code is actually generated.
+### NREQ3 Reliability
+This module must work with any AASX server. No matter what assets are served, the functions of this module must work without crashing.
+### NREQ2 Performance
+This module must not make use of an extensive amount of requests to a server. The requests should be kept at a minimum, since they require most time in the computation process.
 ## 3.3 Module Context
 
 
