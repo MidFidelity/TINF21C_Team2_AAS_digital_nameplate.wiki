@@ -43,6 +43,26 @@ This module must work with any AASX server. No matter what assets are served, th
 ### NREQ2 Performance
 This module must not make use of an extensive amount of requests to a server. The requests should be kept at a minimum, since they require most time in the computation process.
 ## 3.3 Module Context
+```json
+{
+  "aaslist": [
+    {
+      "name": "<name1>",
+      "iri": "<iri1>",
+      "url": "<url1>"
+    },
+    {
+      "name": "<name2>",
+      "iri": "<iri2>",
+      "url": "<url2>"
+    }
+  ]
+}
+```
+
+```json
+
+```
 
 
 # 4 Analysis
