@@ -27,7 +27,7 @@
 # 2 Glossary
 - **AAS** - asset administration shell
 - **AASX** - file format to store an asset
-- **[AASX server]** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
+- **[AASX server](https://github.com/admin-shell-io/aasx-server)** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
 # 3 Module Requirements
 ## 3.1 User View
