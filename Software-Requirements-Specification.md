@@ -1,4 +1,4 @@
-## Version Log
+## Version Control
 
 |Version|Date|Author|Comment|
 |-----|-----------|------------|---------------------|
