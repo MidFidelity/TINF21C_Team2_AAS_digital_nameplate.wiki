@@ -26,7 +26,10 @@
 This module provides a graphical user interface (GUI), which is simple but effective. It is the frontend for the nameplate generator and guides the user through the workflow from entering the server address to downloadging the desired nameplate.
 
 # 2 Glossary
-**GUI** - graphical user interface
+- **GUI** - graphical user interface
+- **AAS** - asset administration shell
+- **AASX** - file format to store an asset
+- **[AASX server]** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
 
 # 3 Module Requirements
