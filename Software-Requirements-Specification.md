@@ -1,5 +1,3 @@
-# Software Requirement Specification
-
 ## Version Log
 
 |Version|Date|Author|Comment|
