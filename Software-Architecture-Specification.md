@@ -1,5 +1,3 @@
-# Software Architecture Specification
-
 ## Version Control
 
 |Version|Date|Author|Comment|
