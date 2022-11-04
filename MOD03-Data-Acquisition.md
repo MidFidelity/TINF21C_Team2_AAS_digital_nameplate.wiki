@@ -43,6 +43,7 @@ This module must work with any AASX server. No matter what assets are served, th
 ### NREQ2 Performance
 This module must not make use of an extensive amount of requests to a server. The requests should be kept at a minimum, since they require most time in the computation process.
 ## 3.3 Module Context
+When a server address is inserted into the search bar on the start page, the server address is forwarded to this module, where the data requesting and refining takes place. This module then requests all assets that this server can provide. They are returned in a string format. This string is then casted into a json object using regular expressions. The resulting json objects is listed here:
 ```json
 {
   "aaslist": [
@@ -60,10 +61,30 @@ This module must not make use of an extensive amount of requests to a server. Th
 }
 ```
 
+This object is then returned to the web interface (MOD01), which then creates the asset list from it.
+
+When a user chooses an asset to look at, the name of the asset is given to this module, which then requests the data of the `nameplate` submodel. Out of this data, this module then filters all the information that need to go onto the nameplate and puts it into a json object, which is listed below. From this object, the web interface also creates the asset view.
+
 ```json
+{
+  "assetName": "Bosch_PrecisionModulePSK",
+  "manufacturerName": "Bosch Rexroth AG",
+  "physicalAddress": {
+    "countryCode": "DE",
+    "cityTown": "Lohr am Main",
+    "zipCode": "97816",
+    "street": "Zum Eisengießer 1"
+  },
+  "serialNumber": "1012160102010001",
+  "batchNumber": "00000",
+  "manufacturerProductDesignation": "Precision Module PSK",
+  "productCountryOfOrigin": "US",
+  "yearOfConstruction": "2019",
+  "fullNameplate": {
 
+  }
+}
 ```
-
 
 # 4 Analysis
 
