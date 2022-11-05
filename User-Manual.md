@@ -50,33 +50,27 @@ The start page is the entry point for the user. Here it will be introduced into 
 **Disclaimer: The backward arrow is not safe to remain in the design. It might be removed in favor of the standard forward- and backward arrows of the browser.**
 
 ![Startpage_light](https://user-images.githubusercontent.com/95174106/197189412-41f3dd05-b8f4-48a2-9691-7a2e141556a0.PNG)
-**UI-Sketch of start page (light-mode)**
 
 ![Startpage_dark](https://user-images.githubusercontent.com/95174106/197189816-5c6e0958-46f1-4261-a85a-e26e293be1c8.PNG)
-**UI-Sketch of start page (dark-mode)**
 
 ## 3.2 Asset List
 
 After the user inserted an address for a reachable AASX server into the search bar and started the fetching, it will be forwarded to the asset list. The user will be presented a list of all the available assets on the given server. For each entry in the table, there will be the name of the asset displayed. At the top of the asset list is a search bar, which allows the user to search for a specific asset on that server. The `Server Address` field is for orientation and shows the user which server he is currently fetching the assets from. When clicked on an asset, the user is forwarded to the asset information.
 
-**With the backward arrow, the user gets back to the start page**
+**With the backward arrow, the user gets back to the start page.**
 
 ![Assetlist_light](https://user-images.githubusercontent.com/95174106/197192041-ce22b48a-e987-4e2d-8501-04d2a1e852fb.PNG)
-**UI-Sketch for asset list**
 
 ## 3.3 Asset Information
 
 In the asset information view, the user is presented all the information for the chosen asset. **This includes all the information that will be included in the nameplate and further information stored in the asset.** In the asset information view, there is the possibility for the user to download the generated nameplate for the asset.
 
 ![Assetinformation_light](https://user-images.githubusercontent.com/95174106/197192190-cdfb8787-0f44-40a0-809f-dd67da28d201.PNG)
-**UI-Sketch of asset-information**
 
 ## 3.4 Download Nameplate
 There are two download buttons available in the asset view for the user. One downloads the namepalte for the chosen asset in `.svg` file format, the other one downloads the nameplate in `.png` file format. The user has the possibility to decide, whether he wants the full information in the QR-Code or just the link, forwarding the user to the asset information by the manufacturer. Choosing the reduced information in the QR-Code is useful, when the physical machine of the asset is small and therefore needs a small nameplate.
 
 ![Downloadexample](https://user-images.githubusercontent.com/95174106/197192513-049e6185-fcf1-488f-9e90-68f907dcca89.PNG)
-
-**Example of download buttons**
 
 ***
 # 4 Copyright
