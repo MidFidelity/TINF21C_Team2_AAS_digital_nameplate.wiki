@@ -28,7 +28,7 @@ This project is a nameplate generator for assets of the Asset Administration She
 - **AAS** - Asset Administration Shell
 - **AASX** - file format to store an asset
 - **[AASX server]** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
-***
+
 # 2 Installation
 ## 2.1 Software Requirements
 To make a server-sided installation, the requirements are:
@@ -41,7 +41,7 @@ To access the nameplate generator as a user, the requirements are:
 ## 2.2 Installation Process
 The nameplate generator is a single-page application with no backend. For installation, only the frontend needs to be served to the user. To install the nameplate generator on a server, download the latest release. Unpack the *.zip* file. The operating server needs to serve the *index.html* file on the desired route to the user. If a user now accesses the website through its browser, the nameplate generator is served up and is ready to be used.
 
-***
+
 # 3 Graphical User Interface
 ## 3.1 Home Page
 The start page is the entry point for the user. Here the user will be introduced to the central control element for the beginning of the workflow, the search bar. In the search bar, the user has to enter the server address of the [AASX server](https://github.com/admin-shell-io/aasx-server) from which the available assets shall be requested. To start the process of fetching data, the user has to press *enter* or click the search icon. The sun- and moon icon toggle the website between a dark- and a light design. The *About* lettering shows information about what the nameplate generator is. The *Github* lettering yields a link to the GitHub repository of the nameplate generator. If the given server is reachable, the user will be forwarded to the asset list.
@@ -83,7 +83,7 @@ There are two download buttons available in the asset view for the user. One dow
 
 *Example download dialog for nameplates*
 
-***
+
 # 4 Copyright
 **MIT License**
 
