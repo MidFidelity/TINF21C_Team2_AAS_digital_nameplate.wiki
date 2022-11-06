@@ -87,13 +87,38 @@ When a user chooses an asset to look at, the name of the asset is given to this 
 ```
 
 # 4 Analysis
+The Data Acquisition module needs to be the working part in between the web interface and the nameplate generation. Both other modules rely on the refined data that this module returns. The web interface needs the parsed json object for all available assets on the server to present the asset list and the extracted data from the *nameplate* submodel of a chosen asset to display the asset view. The nameplate generation needs the refined data from the *nameplate* submodel to generate the nameplate including the QR-code. Hence, robustness and reliability is very important. 
 
+This module needs to provide a function, that provides the necessary information in form of json object from a promise resolution for the web interface to display the asset list.
+
+This module needs to provide a function, that provides the necesssary information in form of a json object from a promise resolution for the web interface to display the asset view and for the nameplate generator to generate a nameplate from that refined information.
 
 # 5 Design
+
 ## 5.1 Risk
 
 # 6 Implementation
+The JavaScript *fetch* API is used to do the requests to the AASX server inputted by the user on the home page.
 
+All the available assets that a server provides are requested from `<serverAddress>/server/listaas`. This endpoint returns a list of strings like the following:
+```json
+{
+  "aaslist": [
+    "0 : Festo_3S7PM0CP4BD : [IRI] smart.festo.com/demo/aas/1/1/454576463545648365874 : /opt/aasx5001/data/01_Festo.aasx",
+    "1 : Bosch_NexoPistolGripNutrunner : [IRI] http://boschrexroth.com/shells/0608842005/917004878 : /opt/aasx5001/data/02_Bosch.aasx",
+    "2 : Bosch_R901509807_1201694127 : [IRI] https://boschrexroth.com/ids/aas?p=p652370&m=R90150807&s=1201694127 : /opt/aasx5001/data/03_Bosch.aasx",
+    "3 : Bosch_CompactModuleBallRailSystem : [IRI] http://boschrexroth.com/shells/R036037000/1005625831090001 : /opt/aasx5001/data/04_Bosch.aasx",
+    "4 : Bosch_CompactModuleToothedBeltDrive : [IRI] http://boschrexroth.com/shells/R036447000/1005625831070001 : /opt/aasx5001/data/05_Bosch.aasx",
+    "5 : Bosch_PrecisionModulePSK : [IRI] http://boschrexroth.com/shells/R055732577/1012160102010001 : /opt/aasx5001/data/06_Bosch.aasx"
+  ]
+}
+```
+
+This list is parsed into the following json:
+
+```json
+
+```
 
 # 7 Module Tests
 ## 7.1 Module Test Plan
