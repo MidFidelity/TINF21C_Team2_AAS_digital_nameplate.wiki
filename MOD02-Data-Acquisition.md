@@ -19,6 +19,7 @@
 | Version | Date | Author | Comment |
 | ------- | ---- | ------ | ------- |
 | 1.0 | 04.11.2022 | Maris Koch | Chapter 1 |
+| 1.1 | 06.11.2022 | Maris Koch | Chapter 2-6 |
 
 ***
 
@@ -26,7 +27,7 @@
 This module focuses on requesting the needed data from a chosen AASX server and refining it into a form, which the web interface and the nameplate generation can work with.
 
 # 2 Glossary
-- **AAS** - asset administration shell
+- **AAS** - Asset Administration Shell
 - **AASX** - file format to store an asset
 - **[AASX server](https://github.com/admin-shell-io/aasx-server)** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
@@ -94,8 +95,16 @@ This module needs to provide a function, that provides the necessary information
 This module needs to provide a function, that provides the necesssary information in form of a json object from a promise resolution for the web interface to display the asset view and for the nameplate generator to generate a nameplate from that refined information.
 
 # 5 Design
+To make this module work as uncomplicated as possible with the other modules, a design with a minimal amount of functions called from other modules was chosen.
+
+Functions:
+- function to get a json object which contains all information to generate asset list
+- function to get a json object which contains all information to generate asset view
+- function to get json object which contains information to go on nameplate
+- function to generate STring for QR-code generation
 
 ## 5.1 Risk
+At the current point in time, the data extraction from the *namepalte* submodel is not fully implemented. The extraction for the different cases described in the nameplate generation yields challenges.
 
 # 6 Implementation
 The JavaScript *fetch* API is used to do the requests to the AASX server inputted by the user on the home page.
@@ -136,7 +145,24 @@ This list is parsed using the regular expression `\d*? : (.*?) : \[IRI\] (.*?) :
 Furthermore, the Data Acquisition module refines the data from the *namepalte* submodel. This data is requested from `/aas/<modelName>/submodels/nameplate/complete`. This endpoint returns a json object that is then parsed through various if conditions. The resulting filtered json object is the following:
 
 ```json
+{
+  "assetName": "Bosch_PrecisionModulePSK",
+  "manufacturerName": "Bosch Rexroth AG",
+  "physicalAddress": {
+    "countryCode": "DE",
+    "cityTown": "Lohr am Main",
+    "zipCode": "97816",
+    "street": "Zum Eisengießer 1"
+  },
+  "serialNumber": "1012160102010001",
+  "batchNumber": "00000",
+  "manufacturerProductDesignation": "Precision Module PSK",
+  "productCountryOfOrigin": "US",
+  "yearOfConstruction": "2019",
+  "fullNameplate": {
 
+  }
+}
 ```
 
 # 7 Module Tests
