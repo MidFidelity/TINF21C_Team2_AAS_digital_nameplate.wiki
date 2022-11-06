@@ -17,6 +17,7 @@
 | ------- | ---- | ------ | ------- |
 | 1.0 | 20.10.2022 | Maris Koch | Created User Manual |
 | 1.1 | 21.10.2022 | Maris Koch | First complete user manual with UI-Sketches |
+| 1.2 | 06.11.2022 | Maris Koch | Reworked User Manual with feedback from Adrian Khairi and Erika Zhang |
 
 ***
 # 1 Introduction
@@ -49,10 +50,12 @@ If the server is not reachable, the user will be notified.
 
 Take into consideration that the backward arrow is not safe to remain in the design. It might be removed in favour of the standard forward- and backward arrows of the browser.
 
-![Startpage_light](https://user-images.githubusercontent.com/95174106/197189412-41f3dd05-b8f4-48a2-9691-7a2e141556a0.PNG)
+<img src="https://user-images.githubusercontent.com/95174106/197189412-41f3dd05-b8f4-48a2-9691-7a2e141556a0.PNG" alt="home page in light mode" width="800">
+
 *Home Page in light mode*
 
-![Startpage_dark](https://user-images.githubusercontent.com/95174106/197189816-5c6e0958-46f1-4261-a85a-e26e293be1c8.PNG)
+<img src="https://user-images.githubusercontent.com/95174106/197189816-5c6e0958-46f1-4261-a85a-e26e293be1c8.PNG" alt="home page in dark mode" width="800">
+
 *Home Page in dark mode*
 
 ## 3.2 Asset List
@@ -61,20 +64,23 @@ After the user inserted an address for a reachable AASX server into the search b
 
 With the backward arrow, the user gets back to the start page.
 
-![Assetlist_light](https://user-images.githubusercontent.com/95174106/197192041-ce22b48a-e987-4e2d-8501-04d2a1e852fb.PNG)
+<img src="https://user-images.githubusercontent.com/95174106/197192041-ce22b48a-e987-4e2d-8501-04d2a1e852fb.PNG" alt="asset list in light mode" width="800">
+
 *Asset List in light mode*
 
 ## 3.3 Asset Information
 
 In the asset information view, the user is presented all the information for the chosen asset. This includes all the information that will be included in the nameplate and further information stored in the asset. In the asset information view, there is the possibility for the user to download the generated nameplate for the asset.
 
-![Assetinformation_light](https://user-images.githubusercontent.com/95174106/197192190-cdfb8787-0f44-40a0-809f-dd67da28d201.PNG)
+<img src="https://user-images.githubusercontent.com/95174106/197192190-cdfb8787-0f44-40a0-809f-dd67da28d201.PNG" alt="asset information in light mode" width="800">
+
 *Asset Information in light mode*
 
 ## 3.4 Download Nameplate
 There are two download buttons available in the asset view for the user. One downloads the nameplate for the chosen asset in *.svg* file format, the other downloads the nameplate in *.png* file format. The user has the possibility to decide, whether he wants the full information in the QR-Code or just the link, forwarding the user to the asset information by the manufacturer. Choosing the reduced information in the QR-Code is useful, when the physical machine of the asset is small and therefore needs a small nameplate.
 
 ![Downloadexample](https://user-images.githubusercontent.com/95174106/197192513-049e6185-fcf1-488f-9e90-68f907dcca89.PNG)
+
 *Example download dialog for nameplates*
 
 ***
