@@ -114,7 +114,26 @@ All the available assets that a server provides are requested from `<serverAddre
 }
 ```
 
-This list is parsed into the following json:
+This list is parsed using the regular expression `\d*? : (.*?) : \[IRI\] (.*?) : (.*?)$` into the following json:
+
+```json
+{
+  "aaslist": [
+    {
+      "name": "<name1>",
+      "iri": "<iri1>",
+      "url": "<url1>"
+    },
+    {
+      "name": "<name2>",
+      "iri": "<iri2>",
+      "url": "<url2>"
+    }
+  ]
+}
+```
+
+Furthermore, the Data Acquisition module refines the data from the *namepalte* submodel. This data is requested from `/aas/<modelName>/submodels/nameplate/complete`. This endpoint returns a json object that is then parsed through various if conditions. The resulting filtered json object is the following:
 
 ```json
 
