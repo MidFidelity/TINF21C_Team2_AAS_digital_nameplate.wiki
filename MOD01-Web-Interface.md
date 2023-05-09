@@ -254,19 +254,24 @@ The focus of this module is to create an appealing and functional GUI which work
 This three step workflow, start page - asset list - asset view, is depicted in the following images.
 
 ### Start page:
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e" alt="start page in light mode" width="800">
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e" alt="start page" width="800">
+
+### Searchbar suggestions
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/fca4cada-3a60-403c-8975-226f55e12b1d" alt="searchbar suggestions" width="800">
 
 ### Asset list:
 <img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/74c25785-d5fa-4911-a811-45abb5bd447c" alt="asset list" width="800">
 
 ### Asset view:
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/88e99bbe-e160-48a2-896e-89fc65179428" alt="asset information with nameplate download" width="800">
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/88e99bbe-e160-48a2-896e-89fc65179428" alt="asset view" width="800">
+
+### Example Nameplate:
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/c85d8ace-1a0c-4b3e-b33c-681c91b00a76" alt="example nameplate" width="805">
 
 ## 5.1 Risk
 The front end is based on the opensource library [React](https://github.com/facebook/react). It has been created by Meta, formerly known as Facebook, and is published under the MIT license. This allows our team to use the library for our own purposes and to change it if needed. If Meta decided to change the license to a copyright, that would either cause license costs for the web interface or the GUI needs to be recode with a different library or framework, e.g. Angular. However, due to the great publicity of React and it having a serious opensource competitor under the MIT license, [Angular](https://github.com/angular/angular) by Google, the risk of React changing its license to a copyright can be classified as low.
 
 # 6 Implementation
-
 
 # 7 Module Tests
 ## 7.1 Module Test Plan
