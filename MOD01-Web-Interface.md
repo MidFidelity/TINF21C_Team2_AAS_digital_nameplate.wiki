@@ -254,13 +254,13 @@ The focus of this module is to create an appealing and functional GUI which work
 This three step workflow, start page - asset list - asset view, is depicted in the following images.
 
 ### Start page:
-<img src="https://user-images.githubusercontent.com/95174106/197570879-e97b4680-198e-4874-957a-d6156b438b26.PNG" alt="start page in light mode" width="800">
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e" alt="start page in light mode" width="800">
 
 ### Asset list:
-<img src="https://user-images.githubusercontent.com/95174106/197570896-7be0bc57-4cc3-46b3-aaef-53428d8a3dde.PNG" alt="asset list" width="800">
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/74c25785-d5fa-4911-a811-45abb5bd447c" alt="asset list" width="800">
 
 ### Asset view:
-<img src="https://user-images.githubusercontent.com/95174106/197570902-7be11bda-b934-404b-a8d0-357b4ffc3a1d.PNG" alt="asset information with nameplate download" width="800">
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/88e99bbe-e160-48a2-896e-89fc65179428" alt="asset information with nameplate download" width="800">
 
 ## 5.1 Risk
 The front end is based on the opensource library [React](https://github.com/facebook/react). It has been created by Meta, formerly known as Facebook, and is published under the MIT license. This allows our team to use the library for our own purposes and to change it if needed. If Meta decided to change the license to a copyright, that would either cause license costs for the web interface or the GUI needs to be recode with a different library or framework, e.g. Angular. However, due to the great publicity of React and it having a serious opensource competitor under the MIT license, [Angular](https://github.com/angular/angular) by Google, the risk of React changing its license to a copyright can be classified as low.
