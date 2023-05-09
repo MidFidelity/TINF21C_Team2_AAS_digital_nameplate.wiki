@@ -16,14 +16,15 @@
 - [9 Appendix](#9-appendix)
 
 # Changelog
-| Version | Date | Author | Comment |
-| ------- | ---- | ------ | ------- |
-| 1.0 | 24.10.2022 | Maris Koch | Chapters 1-5 |
+| Version | Date       | Author     | Comment               |
+| ------- | ---------- | ---------- | --------------------- |
+| 1.0     | 24.10.2022 | Maris Koch | Chapters 1-5          |
+| 1.1     | 09.05.2023 | Maris Koch | Reworked Chapters 1-5 |
 
 ***
 
 # 1 Scope
-This module provides a graphical user interface (GUI), which is an intuitiv illustration of content. It is the frontend of the nameplate generator and guides the user through the workflow from entering the server address to downloading the desired nameplate.
+This module provides a graphical user interface (GUI), which is an intuitiv illustration of content. It is the frontend of the nameplate generator guides the user through the workflow from entering the server address to downloading the desired nameplate.
 
 # 2 Glossary
 - **GUI** - graphical user interface
@@ -31,10 +32,11 @@ This module provides a graphical user interface (GUI), which is an intuitiv illu
 - **AASX** - file format to store an asset
 - **[AASX server](https://github.com/admin-shell-io/aasx-server)** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
-
 # 3 Module Requirements
 ## 3.1 User View
-The user experience is based on a three stage workflow. The user enters the nameplate generator on the start page. Here, the search bar is present to enter the aasx server address. Beyond that, formerly visited aasx server addresses will be provided as suggestions for the search bar. At the top of the page, a `Home` button is displayed, which always gives the user the possibility to return to the start page, a `About` button providing extra information around the application and a `GitHub` button, which leads to the GitHub repository. After inserting the server address of the aasx server, the assets get loaded from it. Continuing from there, the user gets forwarded to the asset list. This list displays all assets that the server provides. The user has the ability to search through the asset list by using the search bar at the top of the page. Furthermore, the user can now choose one asset to be displayed in detail in the asset view. In this screen, the user gets offered information saved in the asset by the manufacturer and the possibility to download the nameplate for the asset in `.png` or `.svg` format.
+The user experience is based on a three stage workflow. The user enters the nameplate generator on the start page. Here, the search bar is present to enter the aasx server address. Beyond that, formerly visited aasx server addresses will be provided as suggestions through the search bar. At the top of the page within the hamburger menu, a `Home` button is displayed, which always gives the user the possibility to return to the start page. The same effect can be reached by clicking on the nameplate generator logo in the header bar on the left side. A `About` button in the hamburger menu provides extra information around the application and the `GitHub` button leads to the GitHub repository of this project. After inserting the server address of the aasx server, the assets get loaded from it. Continuing from there, the user gets forwarded to the asset list. This list displays all assets that the server provides. They can be identified via the asset id. If the chosen server supports the V3 api, the product images are displayed. This is not the case for V1 servers, since the older api does not support this feature. The user has the ability to search through the asset list by using the search bar at the top of the page. Furthermore, the user can now choose one asset to be displayed in detail in the asset view. In this screen, the user gets offered information of the asset. This includes all submodels and their contained data. The nameplate submodel is displayed separately on the left side of the screen while all other submodels can be inspected on the right hand side of the screen.
+
+Furthermore, the possibility to download the nameplate for the asset in `.png` or `.svg` format is given. This can be utilized by clicking either the `Download SVG` or the `Download PNG` button. Right above these buttons is a display of a nameplate preview.
 
 ## 3.2 Requirements
 ### DNG.GUI.001 Responsive and Compatible GUI
@@ -47,70 +49,217 @@ The search functions allow the user to search for a certain asset or server. It 
 When clicking the back button the user shall be led to the page, he previously viewed, while being directed to the following page when clicking the forward button.
 ### DNG.GUI.007 Error Handling
 The system has an error handling. When the server is down or does not exist, the user shall be notified.
-
-
+### DNG.USER.001 User-friendly
+The application should be user-friendly, thus, a user with no experience with the website shall be able to use it effortlessly. If the user knows the right server and product name, it shall take them one minute to get to the detail page of the asset they were trying to look at and 20 seconds to download a SVG or PNG version of the nameplate.
 
 ## 3.3 Module Context
-This module has two defined interfaces to display the asset list and the asset information. This enables the web interface to operate together with different modules, as long as the Information are provided in the following format.
+This module has two defined interfaces to display the asset list and the asset view. This enables the web interface to operate together with different modules, as long as the Information are provided in the following format.
 
-The web interface presents the data to the user. On entering the server address and initializing the fetch by clicking the search icon, the data from the aasx server is requested by MOD02. The response is an array of strings. This data is refined by MOD03 by parsing it into JSON using regular expressions. The required return format for the web interface by MOD03 for the display is:
-```json
-{
-  "aaslist": [
-    {
-      "name": "<name1>",
-      "iri": "<iri1>",
-      "url": "<url1>"
-    },
-    {
-      "name": "<name2>",
-      "iri": "<iri2>",
-      "url": "<url2>"
-    }
-  ]
-}
+The web interface presents the data to the user. On entering the server address and initializing the fetch by clicking the search icon, the data from the aasx server is requested by MOD02. The response from the server is refined and returned to MOD01. The data format that MOD01 accepts is the following. From this data, the web interface generates the asset list and the asset view.
 ```
-From this data, the web interface generates the asset list. **In every list entry, the asset name is listed**. When clicking on an asset to enter the asset information view, the web interface sets off data fetching for the chosen asset. It transfers the name of the asset and the server address to MOD02, which fetches the asset from the server. The `Nameplate` submodel ist then passed to MOD03, which extracts the relevant information out of the asset that shall be displayed. The data is returned in JSON. The following return format by MOD03 is required for correct display by the web interface:
+[
+  {
+    // asset1
+  },
+  {
+    // asset2
+  },
+  {
+    // asset3
+  },
+  {
+    // ...
+  }
+]
+```
+
+The asset mentioned in the format above are defined as follows. The following data is an example asset. On all levels of the json, keys can be added or removed depending on the level of detail of the asset. The web interface dynamically adapts to new keys being present or keys missing. Some urls have been shortened for presentation purposes.
+
 ```json
 {
-  "assetName": "Bosch_PrecisionModulePSK",
-  "manufacturerName": "Bosch Rexroth AG",
-  "physicalAddress": {
-    "countryCode": "DE",
-    "cityTown": "Lohr am Main",
-    "zipCode": "97816",
-    "street": "Zum Eisengießer 1"
+  "idShort": "Norgren_ISOLine_PRA_802032_M_100",
+  "id": "https://www.norgren.com/ids/aas/4DEF2ED8",
+  "num": 2,
+  "productImages": [
+    "<urlToImage1>",
+    "<urlToImage2>"
+  ],
+  "Nameplate": {
+    "idShort": "Nameplate",
+    "id": "www.example.com/ids/sm/7402_0231_5022_9880",
+    "ManufacturerName": "Norgren GmbH",
+    "ManufacturerProductFamily": "ISOLine",
+    "ManufacturerProductDesignation": "ISOLine 15552 Zylinder, doppeltwirkend",
+    "OrderCode": "PRA/802032/M/100",
+    "Address": {
+      "Department": "Kontakt zu Norgren",
+      "Street": "Bruckstr. 93",
+      "ZipCode": "46519",
+      "City_Town": "Alpen",
+      "State_County": "Nordrhein Westfalen",
+      "VATNumber": "DE191308280",
+      "AddressOfAdditionalLink": "www.norgren.com",
+      "Phone": {
+        "TelephoneNumber": "+49 (0) 2802 49 0"
+      }
+    }
   },
-  "serialNumber": "1012160102010001",
-  "batchNumber": "00000",
-  "manufacturerProductDesignation": "Precision Module PSK",
-  "productCountryOfOrigin": "US",
-  "yearOfConstruction": "2019",
-  "fullNameplate": {
-
+  "ArticleInformation": {
+    "idShort": "ArticleInformation",
+    "id": "www.example.com/ids/sm/0502_0231_5022_6247",
+    "ProductGroup": "51-01-01-03",
+    "GrossWeight": "0.865",
+    "ProductDescription": "Filterregler, G3/8, 40µm, 0,3-10 bar, automatische Entleerung",
+    "IdentifyingOrderNumber": "B84G-3GK-AP3-RME",
+    "UnitOfContent": "1 pc",
+    "Weight": "0.783"
+  },
+  "HandoverDocumentation": {
+    "idShort": "HandoverDocumentation",
+    "id": "www.example.com/ids/sm/7502_0231_5022_1765",
+    "Document00_DatenblattDE": {
+      "DocumentClassification": {
+        "ClassID": "01-01"
+      },
+      "DocumentVersion": {
+        "Language": "DE",
+        "DocumentVersionID": "de 1.5.200.01",
+        "Title": "Datenblatt",
+        "SetDate": "2020-08",
+        "OrganizationName": "Norgren",
+        "OrganizationOfficialName": "Norgren GmbH",
+        "FilePath": "<url>",
+        "DigitalFile01": "/aasx/files/de_1_5_220_PRA_802000M_RA_802000M_RA_8000_RA_8000M_1_.pdf",
+        "PreviewFile": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
+      }
+    },
+    "Document01_DataSheetEN": {
+      "DocumentClassification01": {
+        "ClassificationSystem": "VDI2770:2020",
+        "ClassId": "01-01",
+        "ClassName": "Identification"
+      },
+      "DocumentVersion": {
+        "Language01": "en",
+        "DocumentVersionId": "en 1.5.200.01",
+        "Title": "Datasheet",
+        "SetDate": "2022-04",
+        "OrganizationName": "Norgren",
+        "OrganizationOfficialName": "Norgren GmbH",
+        "FilePath": "<url>",
+        "DigitalFile01": "/aasx/files/en_1_5_220_PRA_802000M_RA_802000M_RA_8000_RA8000M_1_.pdf",
+        "PreviewFile01": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
+      }
+    }
+  },
+  "TechnicalData": {
+    "idShort": "TechnicalData",
+    "id": "www.example.com/ids/sm/0012_0231_5022_6496",
+    "GeneralInformation": {
+      "ManufacturerPartNumber": "PRA/802032/M/100",
+      "ManufacturerName": "Norgren",
+      "FilePath": "<url>",
+      "ManufacturerLogo": "/aasx/files/Norgren_screen_RGB_colour.jpg",
+      "ManufacturerOrderCode": "PRA/802032/M/100",
+      "ProductImage01": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
+    },
+    "ProductClassifications": {
+      "ProductClassificationItem01": {
+        "ProductClassificationSystem": "ECLASS",
+        "ClassificationSystemVersion": "12.0 (BASIC)",
+        "ProductClassId": "51-01-01-03"
+      }
+    },
+    "TechnicalProperties": {
+      "Medium": "Gefilterte, geölte oder ungeölte Druckluft",
+      "PortSize": "G1/8",
+      "Operation": "doppeltwirkend",
+      "OperatingPressure": "1 ... 12 bar",
+      "OperatingTemperature": "-20 ... 80 °C",
+      "CylinderDiameter": "32 mm",
+      "PistonRodDiameter": "12 mm",
+      "StrokeLength": "100 mm",
+      "PerformanceShelfLife": "10 Jahre",
+      "Range": "PRA/802000/M",
+      "Series": "ISOLine"
+    },
+    "FurtherInformation": {
+      "TextStatement": "Prototypische Umsetzung. Norgren übernimmt keine Haftung für die Richtigkeit der Informationen.",
+      "ValidDate": "2022-05-09"
+    }
+  },
+  "MCAD": {
+    "idShort": "MCAD",
+    "id": "www.example.com/ids/sm/3012_0231_5022_9686",
+    "Document00_STEP": {
+      "DocumentClassification01": {
+        "ClassId": "02-02",
+        "ClassificationSystem": "VDI2770:2020",
+        "ClassName": "Zeichnungen, Pläne"
+      },
+      "DocumentClassification02": {
+        "ClassificationSystem": "IDTA-MCAD:2022",
+        "ClassName": "STEP format",
+        "ClassId": "STEP"
+      },
+      "DocumentVersion": {
+        "Language": "NEUTRAL",
+        "DocumentVersionId": "",
+        "Title": "3D STEP AP203 (*.stp)",
+        "SubTitle": "",
+        "Summary": "",
+        "KeyWords": "",
+        "SetDate": "2022-05-06",
+        "OrganizationName": "Norgren",
+        "OfficialNameOfTheOrganization": "Norgren GmbH",
+        "FilePath": "<url>",
+        "DigitalFile": "/aasx/files/PRA_802032_M_100_0_0_0_0_0_.stp",
+        "PreviewFile": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
+      }
+    },
+    "Document01_IGES": {
+      "DocumentClassification01": {
+        "ClassId": "02-02",
+        "ClassificationSystem": "VDI2770:2020",
+        "ClassName": "Zeichnungen, Pläne"
+      },
+      "DocumentClassification02": {
+        "ClassificationSystem": "IDTA-MCAD:2022",
+        "ClassName": "IGES format",
+        "ClassId": "IGES"
+      },
+      "DocumentVersion": {
+        "Language": "NEUTRAL",
+        "DocumentVersionId": "",
+        "Title": "3D IGES (*.igs)",
+        "SubTitle": "",
+        "Summary": "",
+        "KeyWords": "",
+        "SetDate": "2022-05-06",
+        "OrganizationName": "Norgren",
+        "OfficialNameOfTheOrganization": "Norgren GmbH",
+        "FilePath": "<url>",
+        "DigitalFile": "/aasx/files/PRA_802032_M_100_0_0_0_0_0_.igs",
+        "PreviewFile": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
+      }
+    }
   }
 }
 ```
-_This is an example with the asset `Bosch_PrecisionModulePSK` from the public aasx server `https://admin-shell-io.com/51411/`._
 
 # 4 Analysis
-The focus of this module is to create an appealing and functional GUI which works with data from different modules. The entire process of fetching and refining data is moved to different modules. This increases the modularity of the application by keeping the web interface exchangeable, because it provides the visualization of the data separated from its processing. The web interface puts an emphasis on elegance in form of simplicity. The GUI is kept minimalistic to avoid confusion of the user. The inputs that user has to give are kept as low as possible. With these points, elegance and minimalism, the user interface provides a positive user experience and supports the nameplate generator to create added value for anyone using it.
+The focus of this module is to create an appealing and functional GUI which works with data from different modules. The entire process of fetching and refining data is moved to different modules. This increases the modularity of the application by keeping the web interface exchangeable, because it provides the visualization of the data separated from its processing. The web interface puts an emphasis on elegance in form of simplicity. The GUI is kept minimalistic to avoid confusion of the user. The inputs that user has to give are kept as low as possible. With these points, the user interface provides a positive user experience and supports the nameplate generator to create value for anyone using it.
 
 # 5 Design
-The user has the choice between dark- and light mode. The modes can be switched by clicking the moon-/sun icon in the navigation bar.
+This three step workflow, start page - asset list - asset view, is depicted in the following images.
 
-This three step workflow, start page - asset list - asset view, is depicted in the following images. **These are UI-Sketches. Final UI images will follow.**
-
-### Start page in light mode:
+### Start page:
 <img src="https://user-images.githubusercontent.com/95174106/197570879-e97b4680-198e-4874-957a-d6156b438b26.PNG" alt="start page in light mode" width="800">
 
-### Start page in dark mode:
-<img src="https://user-images.githubusercontent.com/95174106/197570916-8ce5b276-8f54-4102-b8f5-74dc97fb17d3.PNG" alt="start page in dark mode" width="800">
-
-### Asset list (light mode):
+### Asset list:
 <img src="https://user-images.githubusercontent.com/95174106/197570896-7be0bc57-4cc3-46b3-aaef-53428d8a3dde.PNG" alt="asset list" width="800">
 
-### Asset information with nameplate download (light mode):
+### Asset view:
 <img src="https://user-images.githubusercontent.com/95174106/197570902-7be11bda-b934-404b-a8d0-357b4ffc3a1d.PNG" alt="asset information with nameplate download" width="800">
 
 ## 5.1 Risk
