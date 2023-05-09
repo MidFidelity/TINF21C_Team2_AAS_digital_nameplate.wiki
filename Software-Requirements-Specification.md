@@ -2,11 +2,13 @@
 
 |Version|Date|Author|Comment|
 |-----|-----------|------------|---------------------|
-|1.0|04.10.2022|Janin Ahlemeyer|Initialized the SRS and created a first version |
-|1.1|06.10.2022|Janin Ahlemeyer|Fixed inaccuracies, e.g., diagrams and refined the formulation with Adrian Khairi’s - and Erika Zhang’s review|
-|1.2|09.10.2022|Janin Ahlemeyer|Corrected the document with Adrian Khairi’s, Mika Kuge’s, Erika Zhang’s and the customer’s comments |
-|1.3|14.10.2022|Janin Ahlemeyer|Refined the document with Adrian Khairi’s and Erika Zhang’s comments|
-|1.4|22.10.2022|Janin Ahlemeyer|Added chapter prototype with the assistance of Mika Kuge and Maris Koch’s User Manual|
+|1.0|04.10.2022|Adrian Khairi |Initialized the SRS and created a first version |
+|1.1|06.10.2022|Adrian Khairi |Fixed inaccuracies, e.g., diagrams and refined the formulation with Adrian Khairi’s - and Erika Zhang’s review|
+|1.2|09.10.2022|Adrian Khairi |Corrected the document with Adrian Khairi’s, Mika Kuge’s, Erika Zhang’s and the customer’s comments |
+|1.3|14.10.2022|Adrian Khairi |Refined the document with Adrian Khairi’s and Erika Zhang’s comments|
+|1.4|22.10.2022|Adrian Khairi |Added chapter prototype with the assistance of Mika Kuge and Maris Koch’s User Manual|
+|1.5|05.04.2022|Adrian Khairi |Refined the document with Janin Ahlemeyer’s and Erika Zhang’s comments|
+|2.0|09.05.2022|Adrian Khairi |Made final improvements|
 
 ## Table of contents
 1. [Introduction](#intro)
@@ -26,21 +28,19 @@
     - 4.6 [UC06 Download in PNG format](#UC06)
 5. [System Requirements](#sr)
     - 5.1 [Functional Requirements](#fr)
-        * 5.1.1 [REQ1 Responsive and compatible GUI](#REQ1)
-        * 5.1.2 [REQ2 Dark and light mode menu](#REQ2)
-        * 5.1.3 [REQ3 Download menu for SVG and PNG format](#REQ3)
-        * 5.1.4 [REQ4 Search functionality](#REQ4)
-        * 5.1.5 [REQ5 Navigation buttons](#REQ5)
-        * 5.1.6 [REQ6 QR-code generator](#REQ6)
-        * 5.1.7 [REQ7 Nameplate generator](#REQ7)
-        * 5.1.8 [REQ8 Nameplate preview](#REQ8)
-        * 5.1.9 [REQ9 Error handling](#REQ9)
+        * 5.1.1 [DNG.GUI.001 Responsive and compatible GUI](#REQ1)
+        * 5.1.3 [DNG.GUI.002 Download menu for SVG and PNG format](#REQ3)
+        * 5.1.4 [DNG.GUI.003 Search functionality](#REQ4)
+        * 5.1.5 [DNG.GUI.004 Navigation buttons](#REQ5)
+        * 5.1.6 [DNG.GUI.005 QR-code generator](#REQ6)
+        * 5.1.7 [DNG.GUI.006 Nameplate generator](#REQ7)
+        * 5.1.8 [DNG.GUI.007 Error handling](#REQ9)
     - 5.2 [Non-functional Requirements](#nfr)
-        * 5.2.1 [NREQ1 User-friendly](#NREQ1)
-        * 5.2.2 [NREQ2 Performance](#NREQ2)
-        * 5.2.3 [NREQ3 Reliability](#NREQ3)
-        * 5.2.4 [NREQ4 Maintainability](#NREQ4)
-        * 5.2.5 [NREQ5 License](#NREQ5)
+        * 5.2.1 [DNG.USER.001 User-friendly](#NREQ1)
+        * 5.2.2 [DNG.PERF.001 Performance](#NREQ2)
+        * 5.2.3 [DNG.REL.001 Reliability](#NREQ3)
+        * 5.2.4 [DNG.REL.001 Maintainability](#NREQ4)
+        * 5.2.5 [DNG.LIC.001 License](#NREQ5)
 6. [UI sketches](#uis)
 7. [Prototype](#prot)
 8. [Bug fixes](#bf)
@@ -99,7 +99,7 @@ The communication architecture abides the client-server model thus employing a R
 
 |Use Case ID|UC01|
 |----------------|-----------------------------|
-|Description|The user gains access to a server by entering the server address into the search bar. When clicking on the search bar a suggestion lists opens and shows the most visited servers. The search function contains autocomplete to ensure easier handling.|
+|Description|The user gains access to a server by entering the server address into the search bar. When clicking on the search bar a suggestion lists opens and shows the most visited servers.|
 |Involved roles|User, AAS-Server|
 |System boundary|AAS-Server, web browser|
 |Precondition|The user knows the server address and the server must exist as well as being available. |
@@ -115,7 +115,7 @@ The communication architecture abides the client-server model thus employing a R
 
 |Use Case ID|UC02|
 |----------------|-----------------------------|
-|Description|Acquire the information of an asset by searching for the product name in the component table directly or with the search bar. The search function contains autocomplete to ensure easier handling.|
+|Description|Acquire the information of an asset by searching for the product name in the component table directly or with the search bar.|
 |Involved roles|User, AAS-Server|
 |System boundary|AAS-Server, web browser|
 |Precondition|The user knows the name of the product and is on the right server containing that specific product. |
@@ -322,21 +322,22 @@ The requirements shall be described using a requirement number, an overview desc
 A high fidelity prototype of the front end application has been designed using the tool Figma and can be found under the following link: [Figma Prototype](https://www.figma.com/proto/txYBDE6dJya51ZhB1Um5bT/UI_sketch?node-id=38%3A509&starting-point-node-id=38%3A509&scaling=scale-down)
 
 The current illustration on the homepage is only a placeholder and will therefore be replaced with a nameplate later on. 
-At the top of the page there is a navigation bar containing a back button, either a sun or moon icon, a home, about and github link. By clicking on the moon and sun icons the user can switch between dark and light mode. Through the back button the user can navigate to the previous page. Furthermore, the home link leads to the home page. 
-After searching for a server by clicking on the magnifying glass the user is led to a component list where they can search for an asset. When clicking on the last row the table expands and a scrolling function is activated. This is simply for sketch purposes since the table will be generated dynamically. The first row leads the user to an example page of an asset, however, for show purposes it does not contain all the information nor the right nameplate. Lastly, clicking on the nameplate results in a nameplate preview with a bigger version filling the page. 
+At the top of the page there is a navigation bar containing a back button. Through the back button the user can navigate to the previous page. Furthermore, the home link leads to the home page. 
+After searching for a server by clicking on the magnifying glass the user is led to an asset list where they can search for an asset. When clicking on the last row the table expands and a scrolling function is activated. This is simply for sketch purposes since the table will be generated dynamically. 
 
 ## 7 Prototype <a name="prot"></a>
 
 This chapter is written based on the [User Manual](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/User-Manual) in the GitHub Wiki and serves as a foundation for the implementation of the project as well as the prototype.
 As described in the previous chapter a [Figma Prototype](https://www.figma.com/proto/txYBDE6dJya51ZhB1Um5bT/UI_sketch?node-id=38%3A509&starting-point-node-id=38%3A509&scaling=scale-down) has been created for the UI concept, however, the design is an objective of the fourth semester. Therefore, the proof of concept shall mostly contain the functional aspects. 
 The application shall be a single page application, thus, the current web page is dynamically rewritten with new data so the user never switches to another page unless they click on a link to an external website. 
-The home page contains a navigation bar consisting of a back button that enables the user to return to the previous page. This is accomplished by using the "React Router" library . The library writes into the browser history, which allows for naviga-tion using the navigation buttons of the browser as well as buttons in the application itself. Alongside with a dark or light mode button that switches icons depending on the current mode the user is in. By clicking on the button, it toggles between a dark and light color theme. On the right side of the bar there shall be a home button, which directs the user to the start page and an about  button, that displays fur-ther information about the project including but not limited to license information. Lastly, there is a link to the GitHub project. Furthermore, the start page contains a search bar, where the user can enter a server address. By clicking on the button illustrated as a magnifying glass the application connects to the server with the given address. If the server with the address responds, the user shall be forwarded to a list of assets that the server contains. 
+The home page contains a navigation bar consisting of a back button that enables the user to return to the previous page. This is accomplished by using the "React Router" library . The library writes into the browser history, which allows for naviga-tion using the navigation buttons of the browser as well as buttons in the application itself. On the right side of the bar there shall be a home button, which directs the user to the start page and an about  button, that displays fur-ther information about the project including but not limited to license information. Lastly, there is a link to the GitHub project. Furthermore, the start page contains a search bar, where the user can enter a server address. By clicking on the button illustrated as a magnifying glass the application connects to the server with the given address. If the server with the address responds, the user shall be forwarded to a list of assets that the server contains. 
 The asset list is generated dynamically and shall therefore contain as many rows as assets exist on the server as well as one header row. If the list is too long to fit on the screen completely, a scrolling function is activated to enable the user to browse the list. Additionally, the user can search for the asset name in the search bar above the table. Next to the search bar the server address is be displayed to ensure easier navigation. 
 If the user clicks on a row, the page shall asynchronously load the information of the chosen asset as well as generate a nameplate with a QR-code. The user can click on the nameplate to view it in full screen. Furthermore, the user can click on the download buttons to download the nameplate in either SVG or PNG format to their device.
 
 
 ## 8 Bug Fixes <a name="bf"></a>
+[BUG10: Images not loading properly](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/115)
+[BUG20: Unreliable server selection and strange loading behaviour](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/123)
 
-Since only a proof of concept has been created so far there have not been any bugs to fix. Therefore, this chapter will be filled in the fourth semester.
 
 
