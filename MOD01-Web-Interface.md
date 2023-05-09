@@ -37,18 +37,18 @@ This module provides a graphical user interface (GUI), which is an intuitiv illu
 The user experience is based on a three stage workflow. The user enters the nameplate generator on the start page. Here, the search bar is present to enter the aasx server address. Beyond that, formerly visited aasx server addresses will be provided as suggestions for the search bar. At the top of the page, a `Home` button is displayed, which always gives the user the possibility to return to the start page, a `About` button providing extra information around the application and a `GitHub` button, which leads to the GitHub repository. After inserting the server address of the aasx server, the assets get loaded from it. Continuing from there, the user gets forwarded to the asset list. This list displays all assets that the server provides. The user has the ability to search through the asset list by using the search bar at the top of the page. Furthermore, the user can now choose one asset to be displayed in detail in the asset view. In this screen, the user gets offered information saved in the asset by the manufacturer and the possibility to download the nameplate for the asset in `.png` or `.svg` format.
 
 ## 3.2 Requirements
-### REQ1 Responsive and Compatible GUI
-It is required that the nameplate generator can be utilized on a desktop computer, tablet and cellphone. When switching devices, the usability and comfort during usage should not be compromised in any way by the screen size. The web interface needs to adapt dynamically to the conditions provided by the user.
-### REQ2 Dark and Light Mode Menu
-It is required that the user has the possibility to switch between a dark- and a light design for the application. There always needs to be a button present that indicates through an icon that it switches the appearance of the application from dark- to light mode and vice versa.
-### REQ3 Download Menu for SVG and PNG format
-When being in the specific asset view, the user needs the possibility to choose whether the nameplate shall be downloaded in `.svg` or `.png` format.
-### REQ5 Navigation Buttons
-The user always needs to be able to **navigate through the application with the forward- and backward arrows.**
-### REQ8 Nameplate preview
-The user needs to be able to preview the nameplate before downloading it.
-### NREQ1 User-friendly
-The application needs to be user-friendly. That means that the usage of the application should be self-explanatory and bugs caused by incorrect usage shall be avoided. The color scheme must be pleasant to the eye.
+### DNG.GUI.001 Responsive and Compatible GUI
+The interface is built on a responsive web design thus it can be accessed on phone and laptop and the view shall adjust according to the user’s device. It shall be compatible with multiple browsers.
+### DNG.GUI.002 Download buttons for SVG and PNG format
+The nameplates are downloaded onto the user’s device. A SVG or PNG version of the exact nameplate displayed on the page shall be downloaded. The format depends on which button is pressed.
+### DNG.GUI.003 Search functionality
+The search functions allow the user to search for a certain asset or server. It requires a search bar where the user can type in the server or product name with the assistance of autocomplete. When clicking the search button, the right asset on server shall be displayed for the user.
+### DNG.GUI.004 Navigation buttons
+When clicking the back button the user shall be led to the page, he previously viewed, while being directed to the following page when clicking the forward button.
+### DNG.GUI.007 Error Handling
+The system has an error handling. When the server is down or does not exist, the user shall be notified.
+
+
 
 ## 3.3 Module Context
 This module has two defined interfaces to display the asset list and the asset information. This enables the web interface to operate together with different modules, as long as the Information are provided in the following format.
