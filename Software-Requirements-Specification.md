@@ -336,7 +336,7 @@ If the user clicks on a row, the page shall asynchronously load the information 
 
 
 ## 8 Bug Fixes <a name="bf"></a>
-[BUG10: Images not loading properly](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/115)
+[BUG10: Images not loading properly](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/115)\
 [BUG20: Unreliable server selection and strange loading behaviour](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/issues/123)
 
 
