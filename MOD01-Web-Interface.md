@@ -23,7 +23,7 @@
 ***
 
 # 1 Scope
-This module provides a graphical user interface (GUI), which is simple but effective. It is the frontend for the nameplate generator and guides the user through the workflow from entering the server address to downloadging the desired nameplate.
+This module provides a graphical user interface (GUI), which is an intuitiv illustration of content. It is the frontend of the nameplate generator and guides the user through the workflow from entering the server address to downloading the desired nameplate.
 
 # 2 Glossary
 - **GUI** - graphical user interface
@@ -38,7 +38,7 @@ The user experience is based on a three stage workflow. The user enters the name
 
 ## 3.2 Requirements
 ### REQ1 Responsive and Compatible GUI
-It is required that the nameplate generator can be used on a desktop computer, tablet and cellphone. When switching devices, the usability and comfort during usage should not be compromised in any way by the screen size. The web interface needs to adapt dynamically to the conditions provided by the user.
+It is required that the nameplate generator can be utilized on a desktop computer, tablet and cellphone. When switching devices, the usability and comfort during usage should not be compromised in any way by the screen size. The web interface needs to adapt dynamically to the conditions provided by the user.
 ### REQ2 Dark and Light Mode Menu
 It is required that the user has the possibility to switch between a dark- and a light design for the application. There always needs to be a button present that indicates through an icon that it switches the appearance of the application from dark- to light mode and vice versa.
 ### REQ3 Download Menu for SVG and PNG format
@@ -91,7 +91,7 @@ From this data, the web interface generates the asset list. **In every list entr
   }
 }
 ```
-This is an example with the asset `Bosch_PrecisionModulePSK` from the public aasx server `https://admin-shell-io.com/51411/`.
+_This is an example with the asset `Bosch_PrecisionModulePSK` from the public aasx server `https://admin-shell-io.com/51411/`._
 
 # 4 Analysis
 The focus of this module is to create an appealing and functional GUI which works with data from different modules. The entire process of fetching and refining data is moved to different modules. This increases the modularity of the application by keeping the web interface exchangeable, because it provides the visualization of the data separated from its processing. The web interface puts an emphasis on elegance in form of simplicity. The GUI is kept minimalistic to avoid confusion of the user. The inputs that user has to give are kept as low as possible. With these points, elegance and minimalism, the user interface provides a positive user experience and supports the nameplate generator to create added value for anyone using it.
@@ -114,7 +114,7 @@ This three step workflow, start page - asset list - asset view, is depicted in t
 <img src="https://user-images.githubusercontent.com/95174106/197570902-7be11bda-b934-404b-a8d0-357b4ffc3a1d.PNG" alt="asset information with nameplate download" width="800">
 
 ## 5.1 Risk
-The front end is based on the opensource library [React](https://github.com/facebook/react). It has been created by Meta (formerly known as Facebook) and is published under the MIT license. This allows our team to use the library for our own purposes and to change it if needed. If Meta decided to change the license to a copyright, that would either cause license costs for the web interface or the GUI needs to be recode with a different library or framework, e.g. Angular. However, due to the great publicity of React and it having a serious opensource competitor under the MIT license, [Angular](https://github.com/angular/angular) by Google, the risk of React changing its license to a copyright can be classified as low.
+The front end is based on the opensource library [React](https://github.com/facebook/react). It has been created by Meta, formerly known as Facebook, and is published under the MIT license. This allows our team to use the library for our own purposes and to change it if needed. If Meta decided to change the license to a copyright, that would either cause license costs for the web interface or the GUI needs to be recode with a different library or framework, e.g. Angular. However, due to the great publicity of React and it having a serious opensource competitor under the MIT license, [Angular](https://github.com/angular/angular) by Google, the risk of React changing its license to a copyright can be classified as low.
 
 # 6 Implementation
 
