@@ -1,30 +1,15 @@
-Version Control
+Version Control 
 
-  -------------------------------------------------------------------------
-  Version   Date           Author      Comment
-  --------- -------------- ----------- ------------------------------------
-  1.0       26.03.2023     Janin       Initialized the STP and created a
-                           Ahlemeyer   first version
 
-  1.1       31.03.2023     Janin       Refined the document with Erika
-                           Ahlemeyer   Zhang's comments
-
-  1.2       05.04.2023     Janin       Improved the document's quality even
-                           Ahlemeyer   more by using inspiration of actual
-                                       enterprise documents
-
-  1.3       15.04.2023     Janin       Refined the document with Adrian
-                           Ahlemeyer   Khairi's comments
-
-  1.4       16.04.2023     Janin       Adjusting test data in cooperation
-                           Ahlemeyer   with Mika Kuge
-
-  1.5       23.04.2023     Janin       Refined the document with Erika
-                           Ahlemeyer   Zhang's comments
-
-  2.0       10.05.2023     Janin       Made final improvements
-                           Ahlemeyer   
-  -------------------------------------------------------------------------
+|Version|Date|Author |Comment|
+| :-: | :-: | :-: | :-: |
+|1\.0|26\.03.2023|Janin Ahlemeyer|Initialized the STP and created a first version |
+|1\.1|31\.03.2023|Janin Ahlemeyer|Refined the document with Erika Zhang’s comments|
+|1\.2|05\.04.2023|Janin Ahlemeyer|Improved the document’s quality even more by using inspiration of actual enterprise documents|
+|1\.3|15\.04.2023|Janin Ahlemeyer|Refined the document with Adrian Khairi’s comments|
+|1\.4|16\.04.2023|Janin Ahlemeyer|Adjusting test data in cooperation with Mika Kuge|
+|1\.5|23\.04.2023|Janin Ahlemeyer|Refined the document with Erika Zhang’s comments|
+|2\.0|10\.05.2023|Janin Ahlemeyer|Made final improvements|
 
 Table of Contents
 
