@@ -20,12 +20,12 @@
 | 1.0     | 24.10.2022 | Maris Koch | Chapters 1-5                                    |
 | 1.1     | 09.05.2023 | Maris Koch | Reworked Chapters 1-5                           |
 | 1.2     | 09.05.2023 | Maris Koch | Added implementation details and updated images |
-| 1.3 | 10.05.2023 | Maris Koch | Implemented Feedback by Mika Kuge |
+| 1.3     | 10.05.2023 | Maris Koch | Implemented Feedback by Mika Kuge               |
 
 ***
 
 # 1 Scope
-This module provides a graphical user interface (GUI), which is an intuitiv illustration of content. It is the frontend of the nameplate generator guides the user through the workflow from entering the server address to downloading the desired nameplate.
+This module provides a graphical user interface (GUI), which is an intuitive illustration of content. It is the frontend of the nameplate generator guides the user through the workflow from entering the server address to downloading the desired nameplate.
 
 # 2 Glossary
 - **GUI** - graphical user interface
