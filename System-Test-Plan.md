@@ -73,10 +73,6 @@
 
 [16. Plan Approvals 19](#plan-approvals)
 
-List of figures
-
-[Figure 11.1: Process description of test activities 17](#_Toc134655873)
-
 # Introduction
 
 The System Test Plan (STP) of the project "AAS Digital Nameplate
