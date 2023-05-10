@@ -1,4 +1,4 @@
-##Version Control 
+## Version Control 
 
 
 |Version|Date|Author |Comment|
@@ -11,7 +11,7 @@
 |1\.5|23\.04.2023|Janin Ahlemeyer|Refined the document with Erika Zhang’s comments|
 |2\.0|10\.05.2023|Janin Ahlemeyer|Made final improvements|
 
-##Table of Contents
+## Table of Contents
 
 [1. Introduction 5](#introduction)
 
