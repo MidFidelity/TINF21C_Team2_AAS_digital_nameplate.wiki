@@ -1,28 +1,3 @@
-System Test Plan
-
-AAS Digital Nameplate Generator
-
-Customer: Rentschler & Holder
-
-Company address: Rotebühlplatz 41, 70178 Stuttgart
-
-Supplier: Team 2
-
-  -------------------------- ------------------ -----------------------------------
-  Role                       Name               Email Address
-
-  Team Lead                  Adrian Khairi      Inf21196\@lehre.dhbw-stuttgart.de
-
-  Test Manager               Janin Ahlemeyer    Inf21006\@lehre.dhbw-stuttgart.de
-
-  System Architect &         Mika Kuge          Inf21059\@lehre.dhbw-stuttgart.de
-  Software Developer                            
-
-  Technical Documentation    Maris Koch         Inf21050 \@lehre.dhbw-stuttgart.de
-
-  Product Manager            Erika Zhang        Inf21174\@lehre.dhbw-stuttgart.de
-  -------------------------- ------------------ -----------------------------------
-
 Version Control
 
   -------------------------------------------------------------------------
