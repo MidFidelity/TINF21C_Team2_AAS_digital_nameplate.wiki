@@ -8,6 +8,7 @@
 |1.3|22.10.2022|Mika Kuge|Adding diagrams|
 |1.4|23.10.2022|Mika Kuge|Refinement based on Adrian Khairi’s - and Erika Zhang’s review|
 |1.5|03.11.2022|Mika Kuge|Refinement based on customer review|
+|2.0|09.05.2022|Mika Kuge|Added missing information|
 
 ## Table of contents
 1. [Introduction](#intro)
@@ -130,23 +131,22 @@ The following model 5.1 illustrates the technical architecture which outlines th
 
 |Class name|Description|Covered Requirements and Use Cases|Source Code location|
 |-----|--------------------|------------------------|---------------------|
-|App|The Root of the frontend. It shall contain all further elements of the frontend. Additionally, it shall contain the current state of the application|REQ1 Responsive and compatible GUI|[App.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/App.js)|
-|NavBar|The navigation bar shall contain the back button, the dark and light mode menu, the home and about button and lastly, a link to the GitHub project. The navigation bar shall accompany the user on every page.|<p>REQ2 Dark and light mode menu</p> <p>NREQ1 User-friendly</p>|NYI|
+|App|The Root of the frontend. It shall contain all further elements of the frontend. Additionally, it shall contain the current state of the application|DNG.USER.001 User-friendly|[App.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/App.js)|
+|NavBar|The navigation bar shall contain the back button, the home and about button and lastly, a link to the GitHub project. The navigation bar shall accompany the user on every page.|DNG.USER.001 User-friendly|[Navbar.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/Navigation/Navbar.js)|
 |Router|The router shall enable changing the content of the website according to the location in the URL bar of the browser||React internal|
-|AboutSection|This shall contain more information related to the project such as the license information.|NREQ5 License|NYI|
+|AboutView|This shall contain more information related to the project such as the license information.|DNG.LIC.001 License|[AboutView](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AboutPage/AboutView.js)|
 |HomeView|The home view shall contain the start page of the application. It shall be shown as a user opens the website.|UC01 Select a Server|[HomeView.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/Homescreen/HomeView.js)|
 |ListView|The list view shall contain the asset list and a search bar to search for an asset by name.|<p>UC02 Browse the Server</p> <p>UC03 Select and view an asset</p>|[ListView.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetList/ListView.js)|
-|AssetView|After selecting an asset, the user shall be led to the asset view, which displays all the necessary data about the chosen asset.|<p>UC03 Select and view an asset</p> <p>UC05 Download in SVG format</p> <p>UC06 Download in PNG format</p> <p>REQ3 Download menu for SVG and PNG format</p>|[AssetView.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetView/AssetView.js)|
-|SearchBar|<p>The search bar shall acquire and pass the user input to the backend. It shall have an autocomplete function.</p><p>The server search bar shall display a list of previously visited servers.</p>|<p>REQ4 Search functionality</p> <p>UC01 Select a Server</p>|[Searchbar](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/Searchbar.js)|
+|AssetView|After selecting an asset, the user shall be led to the asset view, which displays all the necessary data about the chosen asset.|<p>UC03 Select and view an asset</p> <p>UC04 Download in SVG format</p> <p>UC05 Download in PNG format</p> <p>DNG.GUI.002 Download menu for SVG and PNG format</p>|[AssetView.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetView/AssetView.js)|
+|SearchBar|<p>The search bar shall acquire and pass the user input to the backend. It shall have an autocomplete function.</p><p>The server search bar shall display a list of previously visited servers.</p>|<p>DNG.GUI.003 Search functionality</p> <p>UC01 Select a Server</p>|[Searchbar](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/Searchbar.js)|
 |AssetList|This dynamically generated list shall contain all the assets of the chosen server.|<p>UC02 Browse the Server</p> <p>UC03 Select and view an asset</p>|[AssetList.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetList/AssetList.js)|
-|AssetImage|This shall contain a photo of the selected asset, given that the server contains such an image.|UC03 Select and view an asset|NYI|
-|DigitalNameplate|This object shall contain an image of the generated digital nameplate.|REQ8 Nameplate preview|NYI|
-|AssetData|This object shall display all data of the chosen asset in text form. It shall also signal if crucial data is missing.|<p>UC03 Select and view an asset</p> <p>NREQ3: Reliability</p>|[AssetData.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetView/AssetData.js)|
+|AssetImage|This shall contain a photo of the selected asset, given that the server contains such an image.|UC03 Select and view an asset|[AssetData.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetView/AssetData.js)|
+|AssetData|This object shall display all data of the chosen asset in text form. It shall also signal if crucial data is missing.|<p>UC03 Select and view an asset</p> <p>DNG.REL.001 Reliability</p>|[AssetData.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetView/AssetData.js)|
 |AssetListElement|This shall contain the name of one asset in the AssetList.|UC03 Select and view an asset|[AssetListElement.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/AssetList/AssetListElement.js)|
 |AAS-Server Request|This class shall implement methods to get data from the AAS-Server via the HTML5 fetch-API.|<p>UC01 Select a Server</p> <p>UC02 Browse the Server</p> <p>UC03 Select and view an asset</p>|[DataExtractor.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/DataRetrival/DataExtractor.js)|
-|DataRefinement|The data from the server response shall be refined, filtered, checked for missing crucial data and brought into a standard internal format.|NREQ3 Reliability|[DataRefinery.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/DataRetrival/DataRefinery.js)|
-|NameplateGenerator|This class shall generate the nameplate for a chosen asset.|REQ7 Nameplate generator|NYI|
-|QRCodeGenerator|This class shall generate the QR-code needed for generating the nameplate.|REQ6 QR-code generator|NYI|
+|DataRefinement|The data from the server response shall be refined, filtered, checked for missing crucial data and brought into a standard internal format.|DNG.REL.001 Reliability|[DataRefinery.js](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/DataRetrival/DataRefinery.js)|
+|NameplateGenerator|This class shall generate the nameplate for a chosen asset.|DNG.GUI.006 Nameplate generator|[NameplateGenerator](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/NameplateGeneration/NameplateGenerator.js)
+|QRCodeGenerator|This class shall generate the QR-code needed for generating the nameplate.|DNG.GUI.005 QR-code generator|[NameplateGenerator](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/blob/main/APPLICATION/src/NameplateGeneration/NameplateGenerator.js)|
 
 ## 6 Product Perspective <a name="pp"></a>
 
@@ -175,33 +175,33 @@ The three main modules are web interface, data acquisition and nameplate generat
 
 |Subsystem specification ID|MOD01|
 |-------------|--------------------|
-|System requirements covered|<p>REQ1 Responsive and compatible GUI</p> <p>REQ2 Dark and light mode menu</p> <p>REQ3 Download menu for SVG and PNG format</p> <p>REQ5 Navigation buttons</p> <p>REQ8 Nameplate preview</p> <p>NREQ1 User-friendly</p>|
+|System requirements covered|<p>DNG.GUI.001</p> <p>DNG.GUI.002</p> <p>DNG.GUI.003 </p> <p>DNG.USER.001</p> <p>DNG.GUI.004 </p> <p>DNG.GUI.007</p>|
 |Service|<p>The web interface contains the dark and light mode button that enables the user to toggle between a dark and light color theme. A back button which the user can use to navigate to the previous view. Additionally, it contains a home and an about button. Thus, the user can directly be forwarded to the start page and about page.</p><p>Further Buttons and input fields allow the user to interact with the page according to the current state of the page</p>|
 |Interfaces|UI, hardware, software, communication|
 |External data|none|
-|Storage location|*This shall be added in the fourth semester*|
+|Storage location|[src](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/tree/main/APPLICATION/src)|
 |Module documentation|[MOD01 Web Interface](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD01-Web-Interface)|
 
 ## 7.2 MOD02 Data Acquisition <a name="MOD02"></a>
 
 |Subsystem specification ID|MOD02|
 |-------------|--------------------|
-|System requirements covered|<p>REQ4 Search functionality</p> <p>NREQ2 Performance</p> <p>NREQ3 Reliability</p>|
+|System requirements covered|<p>DNG.GUI.003</p> <p>DNG.GUI.005</p> <p>DNG.REL.001</p> <p>DNG.PERF.001</p>|
 |Service|The application must request all asset data form an AAS-Server using its REST-API interface. The different datasets needed for the website to work are implemented in this module. On request the server sends more data than necessary to generate a digital nameplate. Therefore, the raw data from the server must be filtered and checked for completeness and errors to allow further processing in the generation of the nameplate and display of the data.|
 |Interfaces|UI, hardware, software|
 |External data|<p>Asset list</p> <p>Asset data</p>|
-|Storage location|*This shall be added in the fourth semester*|
+|Storage location|[DataRetrival](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/tree/main/APPLICATION/src/DataRetrival)|
 |Module documentation|[MOD02 Data Acquisition](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD02-Data-Acquisition)|
 
 ## 7.3 MOD03 Nameplate generation <a name="MOD03"></a>
 
 |Subsystem specification ID|MOD03|
 |-------------|--------------------|
-|System requirements covered|<p>REQ6 QR-code generator</p> <p>REQ7 Nameplate generator</p>|
+|System requirements covered|<p>DNG.GUI.005</p> <p>DNG.GUI.006</p>|
 |Service|It generates a nameplate corresponding to the DIN standard . It contains general Information, warning signs, certificates and a QR-code.|
 |Interfaces|UI, hardware|
 |External data|Asset data|
-|Storage location|*This shall be added in the fourth semester*|
+|Storage location|[NameplateGeneration](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/tree/main/APPLICATION/src/NameplateGeneration)|
 |Module documentation|[MOD03 Nameplate Generation](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/wiki/MOD03-Nameplate-Generation)|
 
 ## 8 Technical Concept <a name="tc"></a>
