@@ -1,15 +1,122 @@
 ## Version Control 
 
 
-|Version|Date|Author |Comment|
-| :-: | :-: | :-: | :-: |
-|1\.0|26\.03.2023|Janin Ahlemeyer|Initialized the STP and created a first version |
-|1\.1|31\.03.2023|Janin Ahlemeyer|Refined the document with Erika Zhang’s comments|
-|1\.2|05\.04.2023|Janin Ahlemeyer|Improved the document’s quality even more by using inspiration of actual enterprise documents|
-|1\.3|15\.04.2023|Janin Ahlemeyer|Refined the document with Adrian Khairi’s comments|
-|1\.4|16\.04.2023|Janin Ahlemeyer|Adjusting test data in cooperation with Mika Kuge|
-|1\.5|23\.04.2023|Janin Ahlemeyer|Refined the document with Erika Zhang’s comments|
-|2\.0|10\.05.2023|Janin Ahlemeyer|Made final improvements|
+<table style="border: none;width:509.25pt;margin-left:-29.0pt;border-collapse:collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 64.2pt;border: 1pt solid black;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Version</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: 1pt solid black;border-right: 1pt solid black;border-bottom: 1pt solid black;border-image: initial;border-left: none;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Date</span></p>
+            </td>
+            <td style="width: 78pt;border-top: 1pt solid black;border-right: 1pt solid black;border-bottom: 1pt solid black;border-image: initial;border-left: none;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Author&nbsp;</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: 1pt solid black;border-right: 1pt solid black;border-bottom: 1pt solid black;border-image: initial;border-left: none;background: rgb(166, 166, 166);padding: 0cm 5.4pt;height: 21.95pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Comment</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">1.0</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">26.03.2023</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Janin Ahlemeyer</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 27.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Initialized the STP and created a first version&nbsp;</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 40.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">1.1</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 40.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">31.03.2023</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 40.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Janin Ahlemeyer<br>&nbsp;</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 40.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Refined the document with Erika Zhang&rsquo;s comments</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">1.2</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">05.04.2023</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Janin Ahlemeyer</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Improved the document&rsquo;s quality even more by using inspiration of actual enterprise documents</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 26.3pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">1.3</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 26.3pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">15.04.2023</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 26.3pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Janin Ahlemeyer</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 26.3pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Refined the document with Adrian Khairi&rsquo;s comments</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 43.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">1.4</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 43.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">16.04.2023</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 43.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Janin Ahlemeyer</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 43.2pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Adjusting test data in cooperation with Mika Kuge</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">1.5</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">23.04.2023</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Janin Ahlemeyer</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Refined the document with Erika Zhang&rsquo;s comments</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 64.2pt;border-right: 1pt solid black;border-bottom: 1pt solid black;border-left: 1pt solid black;border-image: initial;border-top: none;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">2.0</span></p>
+            </td>
+            <td style="width: 106.3pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">10.05.2023</span></p>
+            </td>
+            <td style="width: 78pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:center;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Janin Ahlemeyer</span></p>
+            </td>
+            <td style="width: 260.75pt;border-top: none;border-left: none;border-bottom: 1pt solid black;border-right: 1pt solid black;background: rgb(217, 217, 217);padding: 0cm 5.4pt;height: 42.15pt;vertical-align: top;">
+                <p style='margin-top:12.0pt;margin-right:0cm;margin-bottom:  0cm;margin-left:0cm;text-align:justify;line-height:150%;font-size:16px;font-family:"Arial",sans-serif;'><span style="font-size:11px;line-height:150%;color:black;">Made final improvements</span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
 ## Table of Contents
 
