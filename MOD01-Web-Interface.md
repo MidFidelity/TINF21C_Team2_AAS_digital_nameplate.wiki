@@ -53,6 +53,9 @@ The system has an error handling. When the server is down or does not exist, the
 ### DNG.USER.001 User-friendly
 The application should be user-friendly, thus, a user with no experience with the website shall be able to use it effortlessly. If the user knows the right server and product name, it shall take them one minute to get to the detail page of the asset they were trying to look at and 20 seconds to download a SVG or PNG version of the nameplate.
 
+### DNG.LIC.001
+The product is an open source software thus a license for publishing it is required.
+
 ## 3.3 Module Context
 This module has two defined interfaces to display the asset list and the asset view. This enables the web interface to operate together with different modules, as long as the Information are provided in the following format.
 
@@ -76,175 +79,69 @@ The web interface presents the data to the user. On entering the server address 
 
 The asset mentioned in the format above are defined as follows. The following data is an example asset. On all levels of the json, keys can be added or removed depending on the level of detail of the asset. The web interface dynamically adapts to new keys being present or keys missing. Some urls have been shortened for presentation purposes.
 
-```json
+```
 {
-  "idShort": "Norgren_ISOLine_PRA_802032_M_100",
-  "id": "https://www.norgren.com/ids/aas/4DEF2ED8",
-  "num": 2,
+  "idShort": "AAS_Type_CD55B20_50",
+  "id": "www.example.com/ids/aas/7031_8082_3022_7912",
+  "num": 8,
   "productImages": [
-    "<urlToImage1>",
-    "<urlToImage2>"
+    "<url>"
   ],
   "Nameplate": {
     "idShort": "Nameplate",
-    "id": "www.example.com/ids/sm/7402_0231_5022_9880",
-    "ManufacturerName": "Norgren GmbH",
-    "ManufacturerProductFamily": "ISOLine",
-    "ManufacturerProductDesignation": "ISOLine 15552 Zylinder, doppeltwirkend",
-    "OrderCode": "PRA/802032/M/100",
+    "id": "www.example.com/ids/sm/0000_4121_5022_2603",
+    "ManufacturerName": "SMC",
+    "ManufacturerProductDesignation": "Kompaktzylinder nach ISO 21287",
+    "ManufacturerProductFamily": "C55",
+    "OrderCode": "CD55B20-50",
+    "SerialNumber": "",
+    "YearOfConstruction": "2022",
     "Address": {
-      "Department": "Kontakt zu Norgren",
-      "Street": "Bruckstr. 93",
-      "ZipCode": "46519",
-      "City_Town": "Alpen",
-      "State_County": "Nordrhein Westfalen",
-      "VATNumber": "DE191308280",
-      "AddressOfAdditionalLink": "www.norgren.com",
+      "Department": "Kontakt zu SMC",
+      "Street": "Boschring 13-15",
+      "ZipCode": "63329",
+      "City_Town": "Egelsbach",
+      "State_County": "Deutschland",
+      "VATNumber": "DE 0123456789",
+      "AddressOfAdditionalLink": "info@smc.de",
       "Phone": {
-        "TelephoneNumber": "+49 (0) 2802 49 0"
+        "TelephoneNumber": "+49 (0) 61 03 / 402 - 0",
+        "TypeOfTelephone": ""
+      }
+    },
+    "Markings": {
+      "Marking00": {
+        "MarkingName": "nach EU-Maschinen-Richtlinie",
+        "FilePath": "<url>",
+        "MarkingFile": "/aasx/Nameplate/CE_Marking_2016.png"
+      },
+      "Marking01": {
+        "MarkingName": "nach EU-RoHS-Richtlinie",
+        "FilePath": "<url>"
+      },
+      "Marking02": {
+        "MarkingName": "nach EU-EMV-Richtlinie",
+        "FilePath": "<url>",
+        "MarkingFile": "/aasx/Nameplate/CE_Marking_2016.png"
+      },
+      "Marking03": {
+        "MarkingName": "RCM Mark"
+      },
+      "Marking04": {
+        "MarkingName": "c UL us - Listed (OL)"
+      },
+      "Marking05": {
+        "MarkingName": "TÜV"
       }
     }
   },
   "ArticleInformation": {
-    "idShort": "ArticleInformation",
-    "id": "www.example.com/ids/sm/0502_0231_5022_6247",
-    "ProductGroup": "51-01-01-03",
-    "GrossWeight": "0.865",
-    "ProductDescription": "Filterregler, G3/8, 40µm, 0,3-10 bar, automatische Entleerung",
-    "IdentifyingOrderNumber": "B84G-3GK-AP3-RME",
-    "UnitOfContent": "1 pc",
-    "Weight": "0.783"
+    // more key-value pairs
   },
-  "HandoverDocumentation": {
-    "idShort": "HandoverDocumentation",
-    "id": "www.example.com/ids/sm/7502_0231_5022_1765",
-    "Document00_DatenblattDE": {
-      "DocumentClassification": {
-        "ClassID": "01-01"
-      },
-      "DocumentVersion": {
-        "Language": "DE",
-        "DocumentVersionID": "de 1.5.200.01",
-        "Title": "Datenblatt",
-        "SetDate": "2020-08",
-        "OrganizationName": "Norgren",
-        "OrganizationOfficialName": "Norgren GmbH",
-        "FilePath": "<url>",
-        "DigitalFile01": "/aasx/files/de_1_5_220_PRA_802000M_RA_802000M_RA_8000_RA_8000M_1_.pdf",
-        "PreviewFile": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
-      }
-    },
-    "Document01_DataSheetEN": {
-      "DocumentClassification01": {
-        "ClassificationSystem": "VDI2770:2020",
-        "ClassId": "01-01",
-        "ClassName": "Identification"
-      },
-      "DocumentVersion": {
-        "Language01": "en",
-        "DocumentVersionId": "en 1.5.200.01",
-        "Title": "Datasheet",
-        "SetDate": "2022-04",
-        "OrganizationName": "Norgren",
-        "OrganizationOfficialName": "Norgren GmbH",
-        "FilePath": "<url>",
-        "DigitalFile01": "/aasx/files/en_1_5_220_PRA_802000M_RA_802000M_RA_8000_RA8000M_1_.pdf",
-        "PreviewFile01": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
-      }
-    }
-  },
-  "TechnicalData": {
-    "idShort": "TechnicalData",
-    "id": "www.example.com/ids/sm/0012_0231_5022_6496",
-    "GeneralInformation": {
-      "ManufacturerPartNumber": "PRA/802032/M/100",
-      "ManufacturerName": "Norgren",
-      "FilePath": "<url>",
-      "ManufacturerLogo": "/aasx/files/Norgren_screen_RGB_colour.jpg",
-      "ManufacturerOrderCode": "PRA/802032/M/100",
-      "ProductImage01": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
-    },
-    "ProductClassifications": {
-      "ProductClassificationItem01": {
-        "ProductClassificationSystem": "ECLASS",
-        "ClassificationSystemVersion": "12.0 (BASIC)",
-        "ProductClassId": "51-01-01-03"
-      }
-    },
-    "TechnicalProperties": {
-      "Medium": "Gefilterte, geölte oder ungeölte Druckluft",
-      "PortSize": "G1/8",
-      "Operation": "doppeltwirkend",
-      "OperatingPressure": "1 ... 12 bar",
-      "OperatingTemperature": "-20 ... 80 °C",
-      "CylinderDiameter": "32 mm",
-      "PistonRodDiameter": "12 mm",
-      "StrokeLength": "100 mm",
-      "PerformanceShelfLife": "10 Jahre",
-      "Range": "PRA/802000/M",
-      "Series": "ISOLine"
-    },
-    "FurtherInformation": {
-      "TextStatement": "Prototypische Umsetzung. Norgren übernimmt keine Haftung für die Richtigkeit der Informationen.",
-      "ValidDate": "2022-05-09"
-    }
-  },
-  "MCAD": {
-    "idShort": "MCAD",
-    "id": "www.example.com/ids/sm/3012_0231_5022_9686",
-    "Document00_STEP": {
-      "DocumentClassification01": {
-        "ClassId": "02-02",
-        "ClassificationSystem": "VDI2770:2020",
-        "ClassName": "Zeichnungen, Pläne"
-      },
-      "DocumentClassification02": {
-        "ClassificationSystem": "IDTA-MCAD:2022",
-        "ClassName": "STEP format",
-        "ClassId": "STEP"
-      },
-      "DocumentVersion": {
-        "Language": "NEUTRAL",
-        "DocumentVersionId": "",
-        "Title": "3D STEP AP203 (*.stp)",
-        "SubTitle": "",
-        "Summary": "",
-        "KeyWords": "",
-        "SetDate": "2022-05-06",
-        "OrganizationName": "Norgren",
-        "OfficialNameOfTheOrganization": "Norgren GmbH",
-        "FilePath": "<url>",
-        "DigitalFile": "/aasx/files/PRA_802032_M_100_0_0_0_0_0_.stp",
-        "PreviewFile": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
-      }
-    },
-    "Document01_IGES": {
-      "DocumentClassification01": {
-        "ClassId": "02-02",
-        "ClassificationSystem": "VDI2770:2020",
-        "ClassName": "Zeichnungen, Pläne"
-      },
-      "DocumentClassification02": {
-        "ClassificationSystem": "IDTA-MCAD:2022",
-        "ClassName": "IGES format",
-        "ClassId": "IGES"
-      },
-      "DocumentVersion": {
-        "Language": "NEUTRAL",
-        "DocumentVersionId": "",
-        "Title": "3D IGES (*.igs)",
-        "SubTitle": "",
-        "Summary": "",
-        "KeyWords": "",
-        "SetDate": "2022-05-06",
-        "OrganizationName": "Norgren",
-        "OfficialNameOfTheOrganization": "Norgren GmbH",
-        "FilePath": "<url>",
-        "DigitalFile": "/aasx/files/PRA_802032_M_100_0_0_0_0_0_.igs",
-        "PreviewFile": "/aasx/files/PH_AC_PRA_802050_3_small.jpg"
-      }
-    }
+  "ContactInformation": {
+    // more key-value pairs
   }
+  // more submodels
 }
 ```
 

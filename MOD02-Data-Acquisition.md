@@ -13,13 +13,12 @@
   - [7.1 Module Test Plan](#71-module-test-plan)
   - [7.2 Module Test Report](#72-module-test-report)
 - [8 Summary](#8-summary)
-- [9 Appendix](#9-appendix)
 
 # Changelog
-| Version | Date | Author | Comment |
-| ------- | ---- | ------ | ------- |
-| 1.0 | 04.11.2022 | Maris Koch | Chapter 1 |
-| 1.1 | 06.11.2022 | Maris Koch | Chapter 2-6 |
+| Version | Date       | Author     | Comment     |
+| ------- | ---------- | ---------- | ----------- |
+| 1.0     | 04.11.2022 | Maris Koch | Chapter 1   |
+| 1.1     | 06.11.2022 | Maris Koch | Chapter 2-6 |
 
 ***
 
@@ -33,78 +32,123 @@ This module focuses on requesting the needed data from a chosen AASX server and 
 
 # 3 Module Requirements
 ## 3.1 User View
-The user does not see much of this module. It works in the back end. Grasps of the work of this module can be seen in the asset view. The data depicted for the chosen asset is based on the filtering of this module on the raw data returned by the AASX server.
+The user does not see this module directly. Parts of the work of this module can be seen in the asset view. The data depicted for the chosen asset is based on the filtering of this module.
 ## 3.2 Requirements
-### REQ4 Search Functionality
-When the user enters a server address for an AASX server on the start page, this module requests all the necessary data to depict the asset list and the asset view. It is important, that this module can work with any ASSX server. No addresses or similar data must be hardcoded.
-### REQ6 QR-code Generator
-This module must provide a function, that puts all necessary information for the QR-code in one string. This string is used in MOD03 where the QR-code is actually generated.
-### NREQ3 Reliability
-This module must work with any AASX server. No matter what assets are served, the functions of this module must work without crashing.
-### NREQ2 Performance
-This module must not make use of an extensive amount of requests to a server. The requests should be kept at a minimum, since they require most time in the computation process.
+### DNG.GUI.007 Error handling
+The system has an error handling. When the server is down or does not exist, the user shall be notified. Furthermore, the module needs to adapt to new and missing keys in the asset to be prepared for future updates of the aas standards.
+
+### DNG.PERF.001 Performance
+The software should maintain a high performance in terms of how fast a website loads including the time fetching data from the server and displaying it. 
+
+### DNG.REL.001 Reliability
+The application needs to be reliable in terms of containing the right information. 
+
+### DNG.MAIN.001 Maintainability
+Each team member shall be able to read and understand the code as well as knowing how to make changes. Additionally, developers not belonging to the team shall be able to do so as well after reading the code for five hours.
+
+### DNG.LIC.001
+The product is an open source software thus a license for publishing it is required.
+
+
 ## 3.3 Module Context
-When a server address is inserted into the search bar on the start page, the server address is forwarded to this module, where the data requesting and refining takes place. This module then requests all assets that this server can provide. They are returned in a string format. This string is then casted into a json object using regular expressions. The resulting json objects is listed here:
-```json
-{
-  "aaslist": [
-    {
-      "name": "<name1>",
-      "iri": "<iri1>",
-      "url": "<url1>"
-    },
-    {
-      "name": "<name2>",
-      "iri": "<iri2>",
-      "url": "<url2>"
-    }
-  ]
-}
+When a server address is inserted into the search bar on the start page, the server address is forwarded to this module, where the data requesting and refining takes place. This module then requests all assets that this server can provide. The data is then returned to the web interface (MOD01), which then creates the asset list from it. This module provides one array which contains many assets.
+```
+[
+  {
+    // asset1
+  },
+  {
+    // asset2
+  },
+  {
+    // asset3
+  },
+  {
+    // ...
+  }
+]
 ```
 
-This object is then returned to the web interface (MOD01), which then creates the asset list from it.
+The asset mentioned in the format above are defined as follows. The following data is an example asset. On all levels of the json, keys can be added or removed depending on the level of detail of the asset. The web interface dynamically adapts to new keys being present or keys missing. Some urls have been shortened for presentation purposes.
 
-When a user chooses an asset to look at, the name of the asset is given to this module, which then requests the data of the `nameplate` submodel. Out of this data, this module then filters all the information that need to go onto the nameplate and puts it into a json object, which is listed below. From this object, the web interface also creates the asset view.
-
-```json
+```
 {
-  "assetName": "Bosch_PrecisionModulePSK",
-  "manufacturerName": "Bosch Rexroth AG",
-  "physicalAddress": {
-    "countryCode": "DE",
-    "cityTown": "Lohr am Main",
-    "zipCode": "97816",
-    "street": "Zum Eisengießer 1"
+  "idShort": "AAS_Type_CD55B20_50",
+  "id": "www.example.com/ids/aas/7031_8082_3022_7912",
+  "num": 8,
+  "productImages": [
+    "<url>"
+  ],
+  "Nameplate": {
+    "idShort": "Nameplate",
+    "id": "www.example.com/ids/sm/0000_4121_5022_2603",
+    "ManufacturerName": "SMC",
+    "ManufacturerProductDesignation": "Kompaktzylinder nach ISO 21287",
+    "ManufacturerProductFamily": "C55",
+    "OrderCode": "CD55B20-50",
+    "SerialNumber": "",
+    "YearOfConstruction": "2022",
+    "Address": {
+      "Department": "Kontakt zu SMC",
+      "Street": "Boschring 13-15",
+      "ZipCode": "63329",
+      "City_Town": "Egelsbach",
+      "State_County": "Deutschland",
+      "VATNumber": "DE 0123456789",
+      "AddressOfAdditionalLink": "info@smc.de",
+      "Phone": {
+        "TelephoneNumber": "+49 (0) 61 03 / 402 - 0",
+        "TypeOfTelephone": ""
+      }
+    },
+    "Markings": {
+      "Marking00": {
+        "MarkingName": "nach EU-Maschinen-Richtlinie",
+        "FilePath": "<url>",
+        "MarkingFile": "/aasx/Nameplate/CE_Marking_2016.png"
+      },
+      "Marking01": {
+        "MarkingName": "nach EU-RoHS-Richtlinie",
+        "FilePath": "<url>"
+      },
+      "Marking02": {
+        "MarkingName": "nach EU-EMV-Richtlinie",
+        "FilePath": "<url>",
+        "MarkingFile": "/aasx/Nameplate/CE_Marking_2016.png"
+      },
+      "Marking03": {
+        "MarkingName": "RCM Mark"
+      },
+      "Marking04": {
+        "MarkingName": "c UL us - Listed (OL)"
+      },
+      "Marking05": {
+        "MarkingName": "TÜV"
+      }
+    }
   },
-  "serialNumber": "1012160102010001",
-  "batchNumber": "00000",
-  "manufacturerProductDesignation": "Precision Module PSK",
-  "productCountryOfOrigin": "US",
-  "yearOfConstruction": "2019",
-  "fullNameplate": {
-
+  "ArticleInformation": {
+    // more key-value pairs
+  },
+  "ContactInformation": {
+    // more key-value pairs
   }
+  // more submodels
 }
 ```
 
 # 4 Analysis
 The Data Acquisition module needs to be the working part in between the web interface and the nameplate generation. Both other modules rely on the refined data that this module returns. The web interface needs the parsed json object for all available assets on the server to present the asset list and the extracted data from the *nameplate* submodel of a chosen asset to display the asset view. The nameplate generation needs the refined data from the *nameplate* submodel to generate the nameplate including the QR-code. Hence, robustness and reliability is very important. 
 
-This module needs to provide a function, that provides the necessary information in form of json object from a promise resolution for the web interface to display the asset list.
-
-This module needs to provide a function, that provides the necesssary information in form of a json object from a promise resolution for the web interface to display the asset view and for the nameplate generator to generate a nameplate from that refined information.
+This module needs to provide an interface, that provides the necessary information in form of json object from a promise resolution for the web interface to display the asset list and asset view.
 
 # 5 Design
-To make this module work as uncomplicated as possible with the other modules, a design with a minimal amount of functions called from other modules was chosen.
+This module was designed to do the data refining. Hence, MOD01 and MOD03 do not have any data retrieval from the aasx server selected by the user implemented. The other two modules focus only on the visual representation of the data in form of the web interface and the nameplate generation.
 
-Functions:
-- function to get a json object which contains all information to generate asset list
-- function to get a json object which contains all information to generate asset view
-- function to get json object which contains information to go on nameplate
-- function to generate STring for QR-code generation
+One of this modules priorities is to work with different api version. To determine the api version of the server the user has selected, an api probing is performed.
 
 ## 5.1 Risk
-At the current point in time, the data extraction from the *namepalte* submodel is not fully implemented. The extraction for the different cases described in the nameplate generation yields challenges.
+Due to the fact, that the standards are under continues advancement, a breaking change in the api could lead to some parts of this module to be rewritten. This should now lead to this module having to be coded from the bottom up again, since in the design phase the emphasis was laying on making this module dynamic. This means that it should be able to handle variations in the data returned e.g. new keys being added or current keys being removed.
 
 # 6 Implementation
 The JavaScript *fetch* API is used to do the requests to the AASX server inputted by the user on the home page.
@@ -122,8 +166,6 @@ All the available assets that a server provides are requested from `<serverAddre
   ]
 }
 ```
-
-This list is parsed using the regular expression `\d*? : (.*?) : \[IRI\] (.*?) : (.*?)$` into the following json:
 
 ```json
 {
@@ -171,6 +213,3 @@ Furthermore, the Data Acquisition module refines the data from the *namepalte* s
 
 
 # 8 Summary
-
-
-# 9 Appendix
