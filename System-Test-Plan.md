@@ -1461,7 +1461,7 @@ manager will do the retesting. The following process description gives a
 global view of testing activities, in particular the defect reporting
 process.
 
-![Test Activities]((https://ibb.co/G5c4QnG))
+![image]((https://ibb.co/G5c4QnG))
 
 # Pass/Fail Criteria
 
