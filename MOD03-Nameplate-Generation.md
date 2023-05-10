@@ -34,6 +34,11 @@ This module focuses on generating the nameplate for an asset chosen by the user.
 # 3 Module Requirements
 ## 3.1 User View
 When the user enters the asset view for a chosen asset, the option to download the nameplate shall be visible. The realization of the download dialog is done in MOD01 and is part of the asset view. In addition to that, a preview of the nameplate is shown right over the download buttons.
+
+Blow, an example nameplate is shown.
+
+<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/bcd8de75-3520-40f5-be0a-f92715d9821d" alt="example nameplate" width="805">
+
 ## 3.2 Requirements
 ### DNG.GUI.005 QR-code generator
 The application is able to generate QR-codes for the nameplates. QR-codes shall be generated for every asset and visible on the detail page. They shall correspond to the DIN Standard.
