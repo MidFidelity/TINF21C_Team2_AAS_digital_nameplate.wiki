@@ -15,10 +15,11 @@
 - [8 Summary](#8-summary)
 
 # Changelog
-| Version | Date       | Author     | Comment     |
-| ------- | ---------- | ---------- | ----------- |
-| 1.0     | 04.11.2022 | Maris Koch | Chapter 1   |
-| 1.1     | 06.11.2022 | Maris Koch | Chapter 2-6 |
+| Version | Date       | Author     | Comment                      |
+| ------- | ---------- | ---------- | ---------------------------- |
+| 1.0     | 04.11.2022 | Maris Koch | Chapter 1                    |
+| 1.1     | 06.11.2022 | Maris Koch | Chapter 2-6                  |
+| 1.2     | 10.05.2022 | Maris Koch | Added implementation details |
 
 ***
 
@@ -145,67 +146,27 @@ This module needs to provide an interface, that provides the necessary informati
 # 5 Design
 This module was designed to do the data refining. Hence, MOD01 and MOD03 do not have any data retrieval from the aasx server selected by the user implemented. The other two modules focus only on the visual representation of the data in form of the web interface and the nameplate generation.
 
-One of this modules priorities is to work with different api version. To determine the api version of the server the user has selected, an api probing is performed.
+One of this modules priorities is to work with different api version. To determine the api version of the server the user has selected, an api probing is performed. As described in the module context, there is only one interface of the module supplying MOD01 and MOD03 with the data necessary for the web interface and the nameplate generation.
 
 ## 5.1 Risk
 Due to the fact, that the standards are under continues advancement, a breaking change in the api could lead to some parts of this module to be rewritten. This should now lead to this module having to be coded from the bottom up again, since in the design phase the emphasis was laying on making this module dynamic. This means that it should be able to handle variations in the data returned e.g. new keys being added or current keys being removed.
 
 # 6 Implementation
-The JavaScript *fetch* API is used to do the requests to the AASX server inputted by the user on the home page.
+The JavaScript *fetch* API is used to do the requests to the aasx server inputted by the user on the home page.
 
-All the available assets that a server provides are requested from `<serverAddress>/server/listaas`. This endpoint returns a list of strings like the following:
-```json
-{
-  "aaslist": [
-    "0 : Festo_3S7PM0CP4BD : [IRI] smart.festo.com/demo/aas/1/1/454576463545648365874 : /opt/aasx5001/data/01_Festo.aasx",
-    "1 : Bosch_NexoPistolGripNutrunner : [IRI] http://boschrexroth.com/shells/0608842005/917004878 : /opt/aasx5001/data/02_Bosch.aasx",
-    "2 : Bosch_R901509807_1201694127 : [IRI] https://boschrexroth.com/ids/aas?p=p652370&m=R90150807&s=1201694127 : /opt/aasx5001/data/03_Bosch.aasx",
-    "3 : Bosch_CompactModuleBallRailSystem : [IRI] http://boschrexroth.com/shells/R036037000/1005625831090001 : /opt/aasx5001/data/04_Bosch.aasx",
-    "4 : Bosch_CompactModuleToothedBeltDrive : [IRI] http://boschrexroth.com/shells/R036447000/1005625831070001 : /opt/aasx5001/data/05_Bosch.aasx",
-    "5 : Bosch_PrecisionModulePSK : [IRI] http://boschrexroth.com/shells/R055732577/1012160102010001 : /opt/aasx5001/data/06_Bosch.aasx"
-  ]
-}
-```
+All the available assets that a server provides are requested from the `<serverAddress>/shells` endpoint. The data acquisition is separated into two major components, the *DataExtractor* and the *DataRefinery*.
 
-```json
-{
-  "aaslist": [
-    {
-      "name": "<name1>",
-      "iri": "<iri1>",
-      "url": "<url1>"
-    },
-    {
-      "name": "<name2>",
-      "iri": "<iri2>",
-      "url": "<url2>"
-    }
-  ]
-}
-```
+## DataExtractor
+The DataExtractor is a JavaScript class that takes a submodel as an input for the constructor to be initialized. Within this class there are two main functions: `extractAllDataV1()` and `extractAllDataV3()`. These two functions extract all data data out of the complex structure returned by the aasx server for their respective api version. This reduces the complexity of the response from the server to a minimum for this application. Both of these functions are recursive. By that, they automatically adapt to a change in the submodel depth, because the function is called for every nested submodel.
 
-Furthermore, the Data Acquisition module refines the data from the *namepalte* submodel. This data is requested from `/aas/<modelName>/submodels/nameplate/complete`. This endpoint returns a json object that is then parsed through various if conditions. The resulting filtered json object is the following:
+## DataRefinery
+The DataRefinery is also implemented as a JavaScript class which is constructed from the server address provided by the user. It implements numerous functionalities. One of them is the api probing through the function `analyzeApiVersion()`. It works through looking in the submodels for the `type` key. This key is a specific feature of the V3  api. Hence, if it is present, it can be concluded that the server provides the V3 api, otherwise it is the V1 api.
 
-```json
-{
-  "assetName": "Bosch_PrecisionModulePSK",
-  "manufacturerName": "Bosch Rexroth AG",
-  "physicalAddress": {
-    "countryCode": "DE",
-    "cityTown": "Lohr am Main",
-    "zipCode": "97816",
-    "street": "Zum Eisengießer 1"
-  },
-  "serialNumber": "1012160102010001",
-  "batchNumber": "00000",
-  "manufacturerProductDesignation": "Precision Module PSK",
-  "productCountryOfOrigin": "US",
-  "yearOfConstruction": "2019",
-  "fullNameplate": {
+Core of the entire module is the private function `getDataFromServer()`. This function is the one that makes the *fetch* call the to aasx server given by the user. It has advanced error handling implemented to detect if the given server does not respond as expected. 
 
-  }
-}
-```
+Also in this class implemented is the function `loadAssetRef()`. It extracts the AssetRef key out of an asset which is demanded by the IEC 63365 standard.
+
+Another important implementation of the DataRefinery is the `getFullAASList()` function. It coordinates the reformatting of the raw data by instantiating instances of the DataExtractor. With its already described functionalities, it breaks down the complex response of the aasx server.
 
 # 7 Module Tests
 ## 7.1 Module Test Plan
@@ -213,3 +174,4 @@ Furthermore, the Data Acquisition module refines the data from the *namepalte* s
 
 
 # 8 Summary
+The DataAcquisition module is responsible for fetching the assets from the given aasx server and reducing the response down to the bare content needed by MOD01 and MOD03. It implements api probing to seamlessly work with V1 and V3 apis without any adaption in any other module. With the advanced error handling, this module is an error resilient component of the Nameplate Generator as a whole.
