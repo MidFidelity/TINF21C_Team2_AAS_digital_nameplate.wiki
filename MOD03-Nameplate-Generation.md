@@ -13,18 +13,18 @@
   - [7.1 Module Test Plan](#71-module-test-plan)
   - [7.2 Module Test Report](#72-module-test-report)
 - [8 Summary](#8-summary)
-- [9 Appendix](#9-appendix)
 
 # Changelog
-| Version | Date | Author | Comment |
-| ------- | ---- | ------ | ------- |
-| 1.0 | 25.10.2022 | Maris Koch | Chapters 1 |
-| 1.1 | 26.10.2022 | Maris Koch | Chapter 2-5|
+| Version | Date       | Author     | Comment                                               |
+| ------- | ---------- | ---------- | ----------------------------------------------------- |
+| 1.0     | 25.10.2022 | Maris Koch | Chapters 1                                            |
+| 1.1     | 26.10.2022 | Maris Koch | Chapter 2-5                                           |
+| 1.2     | 10.05.2023 | Maris Koch | Reworked content and added implementation information |
 
 ***
 
 # 1 Scope
-This module focuses on generating the nameplate for an asset chosen by the user. The generated nameplate is complying to the DIN standards for nameplates and QR-Codes. The nameplate includes all necessary information and can be downloaded in `.png` and `.svg` format. The download is available in the asset view for the chosen asset.
+This module focuses on generating the nameplate for an asset chosen by the user. The generated nameplate is complying to IEC 63365 standard. The nameplate can be downloaded in `.png` and `.svg` format. The download is available in the asset view for the chosen asset.
 
 # 2 Glossary
 - **AAS** - asset administration shell
@@ -33,61 +33,95 @@ This module focuses on generating the nameplate for an asset chosen by the user.
 
 # 3 Module Requirements
 ## 3.1 User View
-When the user enters the asset view for a chosen asset, the option to download the nameplate shall be visible. The realization of the download dialog is done in MOD01 and is part of the asset view. The user shall be able to choose whether the QR-Code on the nameplate shall contain the full information specified by the DIN norm or just the link forwarding the user to the asset information by the manufacturer. Choosing to only have the reference to the manufacturer can be useful when working with physically small devices, where a large QR-Code would have to be printed to small to be scanned reliably.
+When the user enters the asset view for a chosen asset, the option to download the nameplate shall be visible. The realization of the download dialog is done in MOD01 and is part of the asset view. In addition to that, a preview of the nameplate is shown right over the download buttons.
 ## 3.2 Requirements
-### REQ6 QR-Code generator
-There shall be a QR-Code on the nameplate. This QR-Code contains either information about the manufacturer, the product and safety of use or just a reference to the asset information by the manufacturer. Which information the QR-Code shall contain has to be chosen by the user.
-### REQ7 Nameplate Generation
-A nameplate shall be generated for the asset chosen by the user with the according QR-Code (full information or just link) and necessary information on it.
+### DNG.GUI.005 QR-code generator
+The application is able to generate QR-codes for the nameplates. QR-codes shall be generated for every asset and visible on the detail page. They shall correspond to the DIN Standard.
+### DNG.GUI.006 Nameplate generator
+The software create nameplates for the chosen asset. Nameplates according to the IEC 63365 standard shall be generated out of the asset the user chose. It shall contain all the necessary information such as general Information, warning signs, certificates and a QR-code.
+
+### DNG.GUI.007 Error handling
+The system has an error handling. It needs to be able to respond to keys being added and keys being removed due to new versions of the aas.
 
 ## 3.3 Module Context
-When a user chooses an asset from the asset list, MOD02 requests the `nameplate` submodel of the asset from the aasx server, of which the address was inserted on the start page. MOD02 then refines the data and brings it into the desired format this module works with and of which the nameplate can be generated. The required return format by MOD02 for this module is:
-
-**NOT COMPLETE AT THE MOMENT, WILL BE COMPLETED IN THE FUTURE**
-
-```json
-{
-  "assetName": "Bosch_PrecisionModulePSK",
-  "manufacturerName": "Bosch Rexroth AG",
-  "physicalAddress": {
-    "countryCode": "DE",
-    "cityTown": "Lohr am Main",
-    "zipCode": "97816",
-    "street": "Zum Eisengießer 1"
-  },
-  "serialNumber": "1012160102010001",
-  "batchNumber": "00000",
-  "manufacturerProductDesignation": "Precision Module PSK",
-  "productCountryOfOrigin": "US",
-  "yearOfConstruction": "2019",
-  "fullNameplate": {
-
-  }
-}
-```
-This is an example with the asset `Bosch_PrecisionModulePSK` from the public aasx server `https://admin-shell-io.com/51411/`.
-
 The download menu is realized in MOD01 as part of the asset view.
 
+When a user chooses an asset from the asset list, MOD02 supplies this module with the necessary data to generate the nameplate. The required data format by MOD02 is the following.
+
+```
+{
+  "idShort": "AAS_Type_CD55B20_50",
+  "id": "www.example.com/ids/aas/7031_8082_3022_7912",
+  "num": 8,
+  "productImages": [
+    "<url>"
+  ],
+  "Nameplate": {
+    "idShort": "Nameplate",
+    "id": "www.example.com/ids/sm/0000_4121_5022_2603",
+    "ManufacturerName": "SMC",
+    "ManufacturerProductDesignation": "Kompaktzylinder nach ISO 21287",
+    "ManufacturerProductFamily": "C55",
+    "OrderCode": "CD55B20-50",
+    "SerialNumber": "",
+    "YearOfConstruction": "2022",
+    "Address": {
+      "Department": "Kontakt zu SMC",
+      "Street": "Boschring 13-15",
+      "ZipCode": "63329",
+      "City_Town": "Egelsbach",
+      "State_County": "Deutschland",
+      "VATNumber": "DE 0123456789",
+      "AddressOfAdditionalLink": "info@smc.de",
+      "Phone": {
+        "TelephoneNumber": "+49 (0) 61 03 / 402 - 0",
+        "TypeOfTelephone": ""
+      }
+    },
+    "Markings": {
+      "Marking00": {
+        "MarkingName": "nach EU-Maschinen-Richtlinie",
+        "FilePath": "<url>",
+        "MarkingFile": "/aasx/Nameplate/CE_Marking_2016.png"
+      },
+      "Marking01": {
+        "MarkingName": "nach EU-RoHS-Richtlinie",
+        "FilePath": "<url>"
+      },
+      "Marking02": {
+        "MarkingName": "nach EU-EMV-Richtlinie",
+        "FilePath": "<url>",
+        "MarkingFile": "/aasx/Nameplate/CE_Marking_2016.png"
+      },
+      "Marking03": {
+        "MarkingName": "RCM Mark"
+      },
+      "Marking04": {
+        "MarkingName": "c UL us - Listed (OL)"
+      },
+      "Marking05": {
+        "MarkingName": "TÜV"
+      }
+    }
+  },
+  "ArticleInformation": {
+    // more key-value pairs
+  },
+  "ContactInformation": {
+    // more key-value pairs
+  }
+  // more submodels
+}
+```
+
 # 4 Analysis
-The nameplate needs to meet the following requirements:
+The nameplate needs to meet the following requirements according to the mentioned standards:
 - manufacturer name and -address
 - product name and -type
 - serial- and batchnumber
 - country of origin
 - year of construction
-- markings:
-  - CE
-  - AEC
-  - CCC
-  - Ex or IEC Ex (secondary only for explosive-proof devices)
-  - calibration- and metrology
-  - crossed out garbage can
-  - UL, FM, CSA
-  - FCC (for radio devices)
-  - radioactivity
-  - RCM
-  - DNV-GL, LR, ABS (for ship equipment)
+- markings, e.g. CE-Marking
 - for electrical equipment:
   - supply voltage, frequency range, power and input current
   - connection parts
@@ -104,10 +138,18 @@ The nameplate needs to meet the following requirements:
 
 
 # 5 Design
-The nameplates are designed as specified in the DIN norms *(example from Druckmanuskript)*. The information contained is specified in paragraph 4.
+The design of the nameplate is inspired by the examples given in the IEC 63365 standard. This includes the qr-code being oriented on the right side of the nameplate. The marking images are distributed underneath the qr-code. On the nameplate, there is space to display a maximum 7 marking images. If the amount of marking exceeds this, all marking names and additional information are saved in the qr-code and can be scanned any time.
+
+The first heading of the nameplate shows the `OrderCode` of the asset. This code uniquely identifies the physical product. This code was chosen so that any person having to work with the nameplate in a e.g. a production facility can safely and easily identify the machine. In addition to that, order codes contain the product family of the manufacturer, making it possible to identify the category of the machine at a first look.
+
+The second heading is the `ManufacturerProductDesignation` providing further information about the product at hand.
+
+Under the second heading, the company name of the manufacturer and the address is shown. In addition to that, the telephone number as well as the e-mail address of the company is displayed for direct contact. Beneath that, the `AssetRef` is displayed as demanded by IED 63365.
+
+Beneath that, the asset id is displayed. All further attributes are displayed underneath the previously described information until the space to the marking images is fully used.
 
 ## 5.1 Risk
-The specifications of the nameplate are based on DIN norms that are still in review. The states of these norms, that this software is based on, can change on publication. Hence, some reworking might be required in the future, when the final versions are released. 
+Due to the fact, that the standards are under continues advancement, a breaking change in the nameplate specifications could lead to some parts of this module to be rewritten. Making this module highly dynamic and being able to work with varying levels of detail of an asset, this risk is considered minor. This means that it should be able to handle variations in the data returned e.g. new keys being added or current keys being removed.
 
 # 6 Implementation
 The nameplate is generated in a `svg` HTML-element. The text and QR-code is written into it. That allows the nameplate to be directly generated as a scalable vector graphic.
@@ -126,6 +168,4 @@ The conversion to `.png` file format is done, by transferring the content of the
 
 
 # 8 Summary
-
-
-# 9 Appendix
+This module is generating the nameplate supplying a large functionality of the Nameplate Generator as a whole. 

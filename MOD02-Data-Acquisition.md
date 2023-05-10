@@ -149,7 +149,7 @@ This module was designed to do the data refining. Hence, MOD01 and MOD03 do not 
 One of this modules priorities is to work with different api version. To determine the api version of the server the user has selected, an api probing is performed. As described in the module context, there is only one interface of the module supplying MOD01 and MOD03 with the data necessary for the web interface and the nameplate generation.
 
 ## 5.1 Risk
-Due to the fact, that the standards are under continues advancement, a breaking change in the api could lead to some parts of this module to be rewritten. This should now lead to this module having to be coded from the bottom up again, since in the design phase the emphasis was laying on making this module dynamic. This means that it should be able to handle variations in the data returned e.g. new keys being added or current keys being removed.
+Due to the fact, that the standards are under continues advancement, a breaking change in the api could lead to some parts of this module to be rewritten. Making this module highly dynamic and being able to work with varying levels of detail of an asset, this risk is considered minor. This means that it should be able to handle variations in the data returned e.g. new keys being added or current keys being removed.
 
 # 6 Implementation
 The JavaScript *fetch* API is used to do the requests to the aasx server inputted by the user on the home page.

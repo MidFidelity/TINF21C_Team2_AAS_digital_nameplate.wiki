@@ -31,8 +31,8 @@ This project is a nameplate generator for assets of the Asset Administration She
 
 # 2 Installation
 ## 2.1 Software Requirements
-To make a installation, the requirements are:
-- a working server, able to serve a static HTML supported by JavaScript and CSS
+To make an installation, the requirements are:
+- a working server able to serve a static HTML supported by JavaScript and CSS
 - the latest release of the software
 
 To access the nameplate generator as a user, the requirements are:
