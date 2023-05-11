@@ -19,7 +19,6 @@
 | 1.1     | 21.10.2022 | Maris Koch | First complete user manual with UI-Sketches                           |
 | 1.2     | 06.11.2022 | Maris Koch | Reworked User Manual with feedback from Adrian Khairi and Erika Zhang |
 
-***
 # 1 Introduction
 ## 1.1 Overview
 This project is a nameplate generator for assets of the Asset Administration Shell, also known as “AAS”. The application is able to create graphical illustrations based on the properties provided by the AAS including the ability to generate QR codes according to the IEC 63365 standard. Furthermore, a user-friendly frontend application is designed and implemented utilizing React. This includes a start page where the user can enter a server address. After selecting the server, the user is directed a list where all available assets of the chosen server are displayed. After having picked an asset to view in more detail, the exact content of the asset is displayed in an organized and clear structure. A nameplate for the chosen asset can be downloaded in either SVG or PNG format.
@@ -45,7 +44,7 @@ The nameplate generator is a single-page application with no backend. For instal
 ## 3.1 Home Page
 The start page is the entry point for the user. Here the user will be introduced to the central control element for the beginning of the workflow, the search bar. In the search bar, the user has to enter the server address of the [AASX server](https://github.com/admin-shell-io/aasx-server) from which the available assets shall be requested. To start the process of fetching data, the user has to press *enter* or click the search icon. Within the hamburger menu in the navigation bar, there are three additional links: *Home*, *About* and *GitHub*. The *Home* button directs the user to the home page. Under *About* is page that provides additional information about the Nameplate generator. The *GitHub* link yields a link to the GitHub repository of the nameplate generator. If the chosen server by the user is reachable, the user will be forwarded to the asset list. If the server is not reachable, the user will be notified.
 
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e" alt="start page" width="800">
+![start page](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e)
 
 ## 3.2 Asset List
 
@@ -53,19 +52,18 @@ After the user inserted an address for a reachable AASX server into the search b
 
 With the backward arrow of the browser, the user gets back to the start page.
 
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/74c25785-d5fa-4911-a811-45abb5bd447c" alt="asset list" width="800">
+![asset list](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/74c25785-d5fa-4911-a811-45abb5bd447c)
 
 ## 3.3 Asset Information
 
 In the asset information view, the user is presented all the information of the chosen asset. This includes all the information that will be included in the nameplate and further information stored in the asset. In the asset information view, there is the possibility for the user to download the generated nameplate for the asset.
 
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/88e99bbe-e160-48a2-896e-89fc65179428" alt="asset view" width="800">
+![asset view](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/88e99bbe-e160-48a2-896e-89fc65179428)
 
 ## 3.4 Download Nameplate
 There are two download buttons available in the asset view for the user. One downloads the nameplate for the chosen asset in *.svg* file format, the other downloads the nameplate in *.png* file format. This can be achieved by clicking the *Download SVG* or *Download PNG*.
 
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/bcd8de75-3520-40f5-be0a-f92715d9821d" alt="example nameplate" width="800">
-
+![example nameplate](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/bcd8de75-3520-40f5-be0a-f92715d9821d)
 
 # 4 Copyright
 **MIT License**
