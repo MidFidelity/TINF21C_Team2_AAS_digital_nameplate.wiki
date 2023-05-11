@@ -21,8 +21,6 @@
 | 1.1     | 06.11.2022 | Maris Koch | Chapter 2-6                  |
 | 1.2     | 10.05.2022 | Maris Koch | Added implementation details |
 
-***
-
 # 1 Scope
 This module focuses on requesting the needed data from a chosen AASX server and refining it into a form, which the web interface and the nameplate generation can work with.
 
@@ -32,9 +30,12 @@ This module focuses on requesting the needed data from a chosen AASX server and 
 - **[AASX server](https://github.com/admin-shell-io/aasx-server)** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
 # 3 Module Requirements
+
 ## 3.1 User View
 The user does not see this module directly. Parts of the work of this module can be seen in the asset view. The data depicted for the chosen asset is based on the filtering of this module.
+
 ## 3.2 Requirements
+
 ### DNG.GUI.007 Error handling
 The system has an error handling. When the server is down or does not exist, the user shall be notified. Furthermore, the module needs to adapt to new and missing keys in the asset to be prepared for future updates of the aas standards.
 
@@ -50,10 +51,10 @@ Each team member shall be able to read and understand the code as well as knowin
 ### DNG.LIC.001
 The product is an open source software thus a license for publishing it is required.
 
-
 ## 3.3 Module Context
 When a server address is inserted into the search bar on the start page, the server address is forwarded to this module, where the data requesting and refining takes place. This module then requests all assets that this server can provide. The data is then returned to the web interface (MOD01), which then creates the asset list from it. This module provides one array which contains many assets.
-```
+
+```js
 [
   {
     // asset1
@@ -72,7 +73,7 @@ When a server address is inserted into the search bar on the start page, the ser
 
 The asset mentioned in the format above are defined as follows. The following data is an example asset. On all levels of the json, keys can be added or removed depending on the level of detail of the asset. The web interface dynamically adapts to new keys being present or keys missing. Some urls have been shortened for presentation purposes.
 
-```
+```js
 {
   "idShort": "AAS_Type_CD55B20_50",
   "id": "www.example.com/ids/aas/7031_8082_3022_7912",
@@ -169,7 +170,9 @@ Also in this class implemented is the function `loadAssetRef()`. It extracts the
 Another important implementation of the DataRefinery is the `getFullAASList()` function. It coordinates the reformatting of the raw data by instantiating instances of the DataExtractor. With its already described functionalities, it breaks down the complex response of the aasx server.
 
 # 7 Module Tests
+
 ## 7.1 Module Test Plan
+
 ## 7.2 Module Test Report
 
 
