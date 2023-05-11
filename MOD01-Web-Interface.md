@@ -63,7 +63,7 @@ The application should be user-friendly, thus, a user with no experience with th
 ### DNG.LIC.001
 The product is an open source software thus a license for publishing it is required.
 
-$\pagebreak$
+
 
 ## 3.3 Module Context
 This module has two defined interfaces to display the asset list and the asset view. This enables the web interface to operate together with different modules, as long as the Information are provided in the following format.
@@ -158,7 +158,7 @@ The asset mentioned in the format above are defined as follows. The following da
 # 4 Analysis
 The focus of this module is to create an appealing and functional GUI which works with data from different modules. The entire process of fetching and refining data is moved to different modules. This increases the modularity of the application by keeping the web interface exchangeable, because it provides the visualization of the data separated from its processing. The web interface puts an emphasis on elegance in form of simplicity. The GUI is kept minimalistic to avoid confusion of the user. The inputs that user has to give are kept as low as possible. With these points, the user interface provides a positive user experience and supports the nameplate generator to create value for anyone using it.
 
-$\pagebreak$
+
 
 # 5 Design
 This three step workflow, start page - asset list - asset view, is depicted in the following images.
@@ -168,14 +168,14 @@ The start page is the entrypoint of the workflow for the Nameplate Generator. He
 
 ![Startpage](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e)
 
-$\pagebreak$
+
 
 ### Search bar suggestions
 In the suggestions of the search bar, recently used servers are suggested for a quicker entry into the workflow and an improved user experience.
 
 ![Searchbar Suggestions](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/fca4cada-3a60-403c-8975-226f55e12b1d)
 
-$\pagebreak$
+
 
 ### Asset list:
 In the asset list, the user can pick a asset to inspect.
@@ -229,7 +229,7 @@ The functional React component implemented in `APPLICATION/src/Warnings.js` is a
 
 # 7 Module Tests
 
-In this section nearly all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
+In this section nearly all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
 
 ## 7.1 Module Test Plan
 

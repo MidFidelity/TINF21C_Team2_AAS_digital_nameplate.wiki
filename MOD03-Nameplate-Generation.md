@@ -30,7 +30,7 @@ This module focuses on generating the nameplate for an asset chosen by the user.
 - **AASX** - file format to store an asset
 - **[AASX server](https://github.com/admin-shell-io/aasx-server)** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
-$\pagebreak$
+
 
 # 3 Module Requirements
 
@@ -125,6 +125,7 @@ When a user chooses an asset from the asset list, MOD02 supplies this module wit
 
 # 4 Analysis
 The nameplate needs to meet the following requirements according to the mentioned standards:
+
 - manufacturer name and -address
 - product name and -type
 - serial- and batchnumber
