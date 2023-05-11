@@ -180,13 +180,11 @@ In this section all requirements will be tested separately on their functionalit
 
 ## 7.1 Module Test Plan
 
-|Req. - ID|Pass / Fail|When failed: Observation|Tester|
-|:----|:----|:----|:----|
-|DNG.GUI.001|PASS| |Erika Zhang|
-|DNG.GUI.002|PASS| |Maris Koch|
-|DNG.GUI.003|PASS| |Mika Kuge|
-|DNG.GUI.004|PASS| |Adrian Khairi|
-|DNG.GUI.007|PASS| |Mika Kuge|
+|Req. - ID|Functionality|
+|:----|:----|
+|DNG.GUI.005|QR-code generator|
+|DNG.GUI.006|Nameplate generator|
+|DNG.GUI.007|Error handling|
 
 ## 7.2 Module Test Report
 
