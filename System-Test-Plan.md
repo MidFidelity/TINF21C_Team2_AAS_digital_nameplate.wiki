@@ -1704,7 +1704,7 @@ manager will do the retesting. The following process description gives a
 global view of testing activities, in particular the defect reporting
 process.
 
-![image]((https://ibb.co/G5c4QnG))
+![image](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/86472837/f981ce16-121c-45d2-86ff-df66789f2465)
 
 # Pass/Fail Criteria
 
