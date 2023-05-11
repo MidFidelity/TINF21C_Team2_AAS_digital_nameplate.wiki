@@ -49,71 +49,68 @@
 
 ## Table of Contents
 
-[1. Scope 4](#scope)
+- [1. Scope 4](#1-scope)
 
-[2. Reference Material 4](#reference-material)
+- [2. Reference Material 4](#2-reference-material)
 
-[3. Definitions and Acronyms 4](#definitions-and-acronyms)
+- [3. Definitions and Acronyms 4](#3-definitions-and-acronyms)
 
-[4. Test Equipment 4](#test-equipment)
+- [4. Test Equipment 4](#4-test-equipment)
 
-[5. Results of Testsuite \<TS.INST: Access via Link>
-5](#results-of-testsuite-ts.inst-access-via-link)
+- [5. Results of Testsuite \<TS.INST: Access via Link>
+5](#5-results-of-testsuite-tsinst-access-via-link)
 
-[5.1. Results of \<TC.INST.001.F>: Access front end on local machine
-5](#results-of-tc.inst.001.f-access-front-end-on-local-machine)
+	- [5.1. Results of \<TC.INST.001.F>: Access front end on local machine
+5](#51-results-of-tcinst001f-access-front-end-on-local-machine)
 
-[6. Results of Testsuite \<TS.CON: Connect to AAS-Server \>
-6](#results-of-testsuite-ts.con-connect-to-aas-server)
+- [6. Results of Testsuite \<TS.CON: Connect to AAS-Server \>
+6](#6-results-of-testsuite-tscon-connect-to-aas-server)
 
-[6.1. Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar
-6](#results-of-tc.con.001.f-connect-to-aas-server-via-search-bar)
+	- [6.1. Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar 6](#61-results-of-tccon001f-connect-to-aas-server-via-search-bar)
 
-[6.2. Results of \<TC.CON.002.F>: Connect to suggested AAS-Server via
-search bar
-8](#results-of-tc.con.002.f-connect-to-suggested-aas-server-via-search-bar)
+	- [6.2. Results of \<TC.CON.002.F>: Connect to suggested AAS-Server via search bar 8](#62-results-of-tccon002f-connect-to-suggested-aas-server-via-search-bar)
 
-[7. Results of Testsuite \<TS.NAV: Navigation \>
-10](#results-of-testsuite-ts.nav-navigation)
+- [7. Results of Testsuite \<TS.NAV: Navigation \>
+10](#7-results-of-testsuite-tsnav-navigation)
 
-[7.1. Results of \<TC.NAV.001.F \>: Navigation bar
-10](#results-of-tc.nav.001.f-navigation-bar)
+	- [7.1. Results of \<TC.NAV.001.F \>: Navigation bar
+10](#71-results-of-tcnav001f-navigation-bar)
 
-[7.2. Results of \<TC.NAV.002.F \>: Browser's navigation buttons
-12](#results-of-tc.nav.002.f-browsers-navigation-buttons)
+	- [7.2. Results of \<TC.NAV.002.F \>: Browser's navigation buttons
+12](#72-results-of-tcnav002f-browsers-navigation-buttons)
 
-[8. Results of Testsuite \<TS.OV: Overview \>
-13](#results-of-testsuite-ts.ov-overview)
+- [8. Results of Testsuite \<TS.OV: Overview \>
+13](#8-results-of-testsuite-ts.ov-overview)
 
-[8.1. Results of \<TC.OV.001.F>: Choose asset of asset list
-13](#results-of-tc.ov.001.f-choose-asset-of-asset-list)
+	- [8.1. Results of \<TC.OV.001.F>: Choose asset of asset list
+13](#81-results-of-tcov001f-choose-asset-of-asset-list)
 
-[9. Results of Testsuite \<TS.NP: Nameplate>
-16](#results-of-testsuite-ts.np-nameplate)
+- [9. Results of Testsuite \<TS.NP: Nameplate>
+16](#9-results-of-testsuite-tsnp-nameplate)
 
-[9.1. Results of \<TC.NP.001.F>: Download nameplate in SVG
-16](#results-of-tc.np.001.f-download-nameplate-in-svg)
+	- [9.1. Results of \<TC.NP.001.F>: Download nameplate in SVG
+16](#91-results-of-tcnp001f-download-nameplate-in-svg)
 
-[9.2. Results of \<TC.NP.002.F>: Download nameplate in PNG
-17](#results-of-tc.np.002.f-download-nameplate-in-png)
+	- [9.2. Results of \<TC.NP.002.F>: Download nameplate in PNG
+17](#92-results-of-tcnp002f-download-nameplate-in-png)
 
-[10. Results of Testsuite \<TS.PERF: Performance>
-19](#results-of-testsuite-ts.perf-performance)
+- [10. Results of Testsuite \<TS.PERF: Performance>
+19](#10-results-of-testsuite-tsperf-performance)
 
-[10.1. Results of \<TC.PERF.001.F>: Performant under expected or peak
+	- [10.1. Results of \<TC.PERF.001.F>: Performant under expected or peak
 loads
-19](#results-of-tc.perf.001.f-performant-under-expected-or-peak-loads)
+19](#101-results-of-tcperf001f-performant-under-expected-or-peak-loads)
 
-[11. Conclusion 21](#conclusion)
+[11. Conclusion 21](#11-conclusion)
 
-# Scope
+# 1 Scope
 
 The System Test Report (STR) of the project "AAS Digital Nameplate
 Generator" contains the details and results of the test cases defined in
 the System Test Plan (STP). It contains the test cases combined with
 their actual results from executing the test plan.
 
-# Reference Material
+# 2 Reference Material
 
 The sources cited below are utilized as a reference for this document.
 
@@ -121,7 +118,7 @@ The sources cited below are utilized as a reference for this document.
 
 -   IEEE Standard 829-1998, Standard for Software Test Documentation
 
-# Definitions and Acronyms
+# 3 Definitions and Acronyms
 
 **STP** System Test Plan
 
@@ -139,7 +136,7 @@ The sources cited below are utilized as a reference for this document.
 
 **API** Application programming interface
 
-# Test Equipment
+# 4 Test Equipment
 
 It mentions the available hardware and software for testing the
 application.
@@ -210,9 +207,9 @@ The following software are used in addition to client-specific software.
 
 -   Application Clock to measure time
 
-5.  # Results of Testsuite \<TS.INST: Access via Link>
+# 5 Results of Testsuite \<TS.INST: Access via Link>
 
-    1.  # Results of \<TC.INST.001.F>: Access front end on local machine
+## 5.1 Results of \<TC.INST.001.F>: Access front end on local machine
 
 <table style="width:97%;">
 <colgroup>
@@ -507,9 +504,9 @@ The following software are used in addition to client-specific software.
 </tbody>
 </table>
 
-6.  # Results of Testsuite \<TS.CON: Connect to AAS-Server>
+# 6 Results of Testsuite \<TS.CON: Connect to AAS-Server>
 
-    1.  # Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar
+## 6.1 Results of \<TC.CON.001.F>: Connect to AAS-Server via search bar
 
 <table style="width:97%;">
 <colgroup>
@@ -842,7 +839,7 @@ The following software are used in addition to client-specific software.
     </tbody>
 </table>
 
-# Results of \<TC.CON.002.F>: Connect to suggested AAS-Server via search bar
+## 6.2  Results of \<TC.CON.002.F>: Connect to suggested AAS-Server via search bar
 
 <table style="width:98%;">
 <colgroup>
@@ -1175,9 +1172,9 @@ The following software are used in addition to client-specific software.
     </tbody>
 </table>
 
-7.  # Results of Testsuite \<TS.NAV: Navigation>
+# 7 Results of Testsuite \<TS.NAV: Navigation>
 
-    1.  # Results of \<TC.NAV.001.F>: Navigation bar
+## 7.1 Results of \<TC.NAV.001.F>: Navigation bar
 
 <table style="width:97%;">
 <colgroup>
@@ -1401,7 +1398,7 @@ The following software are used in addition to client-specific software.
 </tbody>
 </table>
 
-# Results of \<TC.NAV.002.F>: Browser's navigation buttons
+## 7.2 Results of \<TC.NAV.002.F>: Browser's navigation buttons
 
 <table style="width:97%;">
 <colgroup>
@@ -1613,9 +1610,9 @@ The following software are used in addition to client-specific software.
 </tbody>
 </table>
 
-8.  # Results of Testsuite \<TS.OV: Overview>
+# 8 Results of Testsuite \<TS.OV: Overview>
 
-    1.  # Results of \<TC.OV.001.F>: Choose asset of asset list
+## 8.1 Results of \<TC.OV.001.F>: Choose asset of asset list
 
 <table style="width:98%;">
 <colgroup>
@@ -2151,9 +2148,9 @@ _B84G_4GK_AP3_RME</td>
     </tbody>
 </table>
 
-9.  # Results of Testsuite \<TS.NP: Nameplate>
+# 9 Results of Testsuite \<TS.NP: Nameplate>
 
-    1.  # Results of \<TC.NP.001.F>: Download nameplate in SVG
+## 9.2 Results of \<TC.NP.001.F>: Download nameplate in SVG
 
 <table style="width:97%;">
 <colgroup>
@@ -2466,7 +2463,7 @@ _B84G_4GK_AP3_RME</td>
     </tbody>
 </table>
 
-# Results of \<TC.NP.002.F>: Download nameplate in PNG
+## 9.2 Results of \<TC.NP.002.F>: Download nameplate in PNG
 
 <table style="width:97%;">
 <colgroup>
@@ -2779,9 +2776,9 @@ _B84G_4GK_AP3_RME</td>
     </tbody>
 </table>
 
-1.  # Results of Testsuite \<TS.PERF: Performance>
+# 10 Results of Testsuite \<TS.PERF: Performance>
 
-    1.  # Results of \<TC.PERF.001.F>: Performant under expected or peak loads
+## 10.1 Results of \<TC.PERF.001.F>: Performant under expected or peak loads
 
 <table style="width:99%;">
 <colgroup>
@@ -2987,7 +2984,7 @@ _B84G_4GK_AP3_RME</td>
     </tbody>
 </table>
 
-# Conclusion
+# 11 Conclusion
 
 Since every test case passed, the criteria that denote a successful
 completion of a test phase is met. Therefore, the test phase is
