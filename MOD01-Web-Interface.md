@@ -1,3 +1,8 @@
+
+---
+geometry: "margin=2cm"
+---
+
 ### Table of Contents
 - [1 Scope](#1-scope)
 - [2 Glossary](#2-glossary)
@@ -154,7 +159,8 @@ This three step workflow, start page - asset list - asset view, is depicted in t
 ### Start page:
 The start page is the entrypoint of the workflow for the Nameplate Generator. Here, the user can insert the server address of the aasx server he wants to fetch data from.
 
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e" alt="start page" width="800">
+<!--<img src="" alt="start page" width="800">-->
+![Startpage](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/a154a821-7e29-4be2-9fb2-0aab6388852e)
 
 ### Search bar suggestions
 In the suggestions of the search bar, recently used servers are suggested for a quicker entry into the workflow and an improved user experience.
