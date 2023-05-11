@@ -228,175 +228,29 @@ The functional React component implemented in `APPLICATION/src/Warnings.js` is a
 
 # 7 Module Tests
 
+In this section nearly all requirements will be tested separately on their functionality. Some requirements are not tested, because they have no function to test on.
+
 ## 7.1 Module Test Plan
 
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 212.4pt;border: 1pt solid windowtext;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Req. - ID</span></p>
-            </td>
-            <td style="width: 238.4pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Functionality</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.001</span></p>
-            </td>
-            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Responsive and compatible GUI</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.002</span></p>
-            </td>
-            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Download menu for SVG and PNG format</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.003</span></p>
-            </td>
-            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Search functionality</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.004</span></p>
-            </td>
-            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Navigation buttons</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.005</span></p>
-            </td>
-            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">QR-code generator</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.006</span></p>
-            </td>
-            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Nameplate generator</span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
+|Req. - ID|Functionality|
+|:----|:----|
+|DNG.GUI.001|Responsive and compatible GUI|
+|DNG.GUI.002|Download menu for SVG and PNG format|
+|DNG.GUI.003|Search functionality|
+|DNG.GUI.004|Navigation buttons|
+|DNG.GUI.007|Error handling|
 
 Requirement DNG.USER.001 User friendly is not listed since it is out of scope.
 
 ## 7.2 Module Test Report
 
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 112.7pt;border: 1pt solid windowtext;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Req. - ID</span></p>
-            </td>
-            <td style="width: 128.05pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Pass / Fail</span></p>
-            </td>
-            <td style="width: 92.15pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">When failed: Observation</span></p>
-            </td>
-            <td style="width: 117.9pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Tester</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.001</span></p>
-            </td>
-            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
-            </td>
-            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
-            </td>
-            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Erika Zhang</p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.002</span></p>
-            </td>
-            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
-            </td>
-            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
-            </td>
-            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Mika Kuge</p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.003</span></p>
-            </td>
-            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
-            </td>
-            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
-            </td>
-            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Janin Ahlemeyer</p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.004</span></p>
-            </td>
-            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
-            </td>
-            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
-            </td>
-            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Adrian Khairi</p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.005</span></p>
-            </td>
-            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
-            </td>
-            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
-            </td>
-            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Mika Kuge</p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.006</span></p>
-            </td>
-            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
-            </td>
-            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
-            </td>
-            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
-                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Maris Koch</p>
-            </td>
-        </tr>
-    </tbody>
-</table>
+|Req. - ID|Pass / Fail|When failed: Observation|Tester|
+|:----|:----|:----|:----|
+|DNG.GUI.001|PASS| |Erika Zhang|
+|DNG.GUI.002|PASS| |Maris Koch|
+|DNG.GUI.003|PASS| |Mika Kuge|
+|DNG.GUI.004|PASS| |Adrian Khairi|
+|DNG.GUI.007|PASS| |Mika Kuge|
 
 # 8 Summary
 To sum up, the web interface is the module that provides the visual representation of the Nameplate Generator for the user. It focusses on providing pleasant yet efficient user experience by providing a simple three step workflow. This module focusses on keeping the visual representation separate from the data acquisition to keep the front end exchangeable and extendable. Hence, the web interface can work with any module providing the previously described data format.
