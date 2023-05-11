@@ -176,9 +176,25 @@ This JavaScript class provides numerous supportive functions for the nameplate g
 
 # 7 Module Tests
 
+In this section all requirements will be tested separately on their functionality. 
+
 ## 7.1 Module Test Plan
 
+|Req. - ID|Pass / Fail|When failed: Observation|Tester|
+|:----|:----|:----|:----|
+|DNG.GUI.001|PASS| |Erika Zhang|
+|DNG.GUI.002|PASS| |Maris Koch|
+|DNG.GUI.003|PASS| |Mika Kuge|
+|DNG.GUI.004|PASS| |Adrian Khairi|
+|DNG.GUI.007|PASS| |Mika Kuge|
+
 ## 7.2 Module Test Report
+
+|Req. - ID|Pass / Fail|When failed: Observation|Tester|
+|:----|:----|:----|:----|
+|DNG.GUI.005|PASS| |Maris Koch|
+|DNG.GUI.006|PASS| |Mika Kuge|
+|DNG.GUI.007|PASS| |Mika Kuge|
 
 # 8 Summary
 This module is generating the nameplate supplying a large functionality of the Nameplate Generator as a whole. It supports the IEC 63365 standard. Being separated from the data acquisition, this module can generate nameplates with any form of data supply module as long as the given data format is used.
