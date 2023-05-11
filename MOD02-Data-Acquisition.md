@@ -173,8 +173,127 @@ Another important implementation of the DataRefinery is the `getFullAASList()` f
 
 ## 7.1 Module Test Plan
 
+<table style="border-collapse:collapse;border:none;">
+    <tbody>
+        <tr>
+            <td style="width: 212.4pt;border: 1pt solid windowtext;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Req. - ID</span></p>
+            </td>
+            <td style="width: 238.4pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Functionality</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.007</span></p>
+            </td>
+            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Error handling</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.PERF.001</span></p>
+            </td>
+            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Performance</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.REL.001</span></p>
+            </td>
+            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Reliability</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 212.4pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.MAIN.001</span></p>
+            </td>
+            <td style="width: 238.4pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">Maintainability</span></p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
 ## 7.2 Module Test Report
 
+<table style="border-collapse:collapse;border:none;">
+    <tbody>
+        <tr>
+            <td style="width: 112.7pt;border: 1pt solid windowtext;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Req. - ID</span></p>
+            </td>
+            <td style="width: 128.05pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Pass / Fail</span></p>
+            </td>
+            <td style="width: 92.15pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:left;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">When failed: Observation</span></p>
+            </td>
+            <td style="width: 117.9pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;background: rgb(231, 230, 230);padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="color:black;">Tester</span></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.GUI.007</span></p>
+            </td>
+            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
+            </td>
+            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
+            </td>
+            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Janin Ahlemeyer</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.PERF.001</span></p>
+            </td>
+            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
+            </td>
+            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
+            </td>
+            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Janin Ahlemeyer</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.REL.001</span></p>
+            </td>
+            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
+            </td>
+            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
+            </td>
+            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Janin Ahlemeyer</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 112.7pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'><span style="line-height:115%;">DNG.MAIN.001</span></p>
+            </td>
+            <td style="width: 128.05pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>PASS</p>
+            </td>
+            <td style="width: 92.15pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>&nbsp;</p>
+            </td>
+            <td style="width: 117.9pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0cm 5.4pt;vertical-align: top;">
+                <p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;margin-left:0cm;text-align:justify;line-height:115%;font-size:16px;font-family:"Arial",sans-serif;'>Janin Ahlemeyer</p>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
 # 8 Summary
 The DataAcquisition module is responsible for fetching the assets from the given aasx server and reducing the response down to the bare content needed by MOD01 and MOD03. It implements api probing to seamlessly work with V1 and V3 apis without any adaption in any other module. With the advanced error handling, this module is an error resilient component of the Nameplate Generator as a whole.
