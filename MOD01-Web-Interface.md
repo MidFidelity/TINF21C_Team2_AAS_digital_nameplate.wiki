@@ -21,6 +21,7 @@
 | 1.1     | 09.05.2023 | Maris Koch | Reworked Chapters 1-5                           |
 | 1.2     | 09.05.2023 | Maris Koch | Added implementation details and updated images |
 | 1.3     | 10.05.2023 | Maris Koch | Implemented Feedback by Mika Kuge               |
+| 1.4     | 11.05.2023 | Janin Ahlemeyer | Added Module Tests|
 
 
 # 1 Scope
