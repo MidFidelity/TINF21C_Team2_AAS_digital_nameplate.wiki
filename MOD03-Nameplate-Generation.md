@@ -20,6 +20,7 @@
 | 1.0     | 25.10.2022 | Maris Koch | Chapters 1                                            |
 | 1.1     | 26.10.2022 | Maris Koch | Chapter 2-5                                           |
 | 1.2     | 10.05.2023 | Maris Koch | Reworked content and added implementation information |
+| 1.3     | 11.05.2023 | Janin Ahlemeyer | Added Module Tests |
 
 # 1 Scope
 This module focuses on generating the nameplate for an asset chosen by the user. The generated nameplate is complying to IEC 63365 standard. The nameplate can be downloaded in `.png` and `.svg` format. The download is available in the asset view for the chosen asset.
