@@ -1,8 +1,3 @@
-
----
-geometry: "margin=2cm"
----
-
 ### Table of Contents
 - [1 Scope](#1-scope)
 - [2 Glossary](#2-glossary)
