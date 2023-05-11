@@ -181,7 +181,7 @@ In this section nearly all requirements will be tested separately on their funct
 |DNG.GUI.007|Error handling|
 |DNG.PERF.001|Performance|
 |DNG.REL.001|Reliability|
-|DNG.MAIN.001|Maintainabili-ty|
+|DNG.MAIN.001|Maintainability|
 
 ## 7.2 Module Test Report
 
