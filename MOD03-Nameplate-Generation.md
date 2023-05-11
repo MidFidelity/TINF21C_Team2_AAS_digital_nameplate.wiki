@@ -21,8 +21,6 @@
 | 1.1     | 26.10.2022 | Maris Koch | Chapter 2-5                                           |
 | 1.2     | 10.05.2023 | Maris Koch | Reworked content and added implementation information |
 
-***
-
 # 1 Scope
 This module focuses on generating the nameplate for an asset chosen by the user. The generated nameplate is complying to IEC 63365 standard. The nameplate can be downloaded in `.png` and `.svg` format. The download is available in the asset view for the chosen asset.
 
@@ -31,17 +29,22 @@ This module focuses on generating the nameplate for an asset chosen by the user.
 - **AASX** - file format to store an asset
 - **[AASX server](https://github.com/admin-shell-io/aasx-server)** - server, that can store AAS assets and has a standardized API specified in the GitHub repository
 
+$\pagebreak$
+
 # 3 Module Requirements
+
 ## 3.1 User View
 When the user enters the asset view for a chosen asset, the option to download the nameplate shall be visible. The realization of the download dialog is done in MOD01 and is part of the asset view. In addition to that, a preview of the nameplate is shown right over the download buttons.
 
 Blow, an example nameplate is shown.
 
-<img src="https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/bcd8de75-3520-40f5-be0a-f92715d9821d" alt="example nameplate" width="805">
+![example nameplate](https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate/assets/95174106/bcd8de75-3520-40f5-be0a-f92715d9821d)
 
 ## 3.2 Requirements
+
 ### DNG.GUI.005 QR-code generator
 The application is able to generate QR-codes for the nameplates. QR-codes shall be generated for every asset and visible on the detail page. They shall correspond to the DIN Standard.
+
 ### DNG.GUI.006 Nameplate generator
 The software create nameplates for the chosen asset. Nameplates according to the IEC 63365 standard shall be generated out of the asset the user chose. It shall contain all the necessary information such as general Information, warning signs, certificates and a QR-code.
 
@@ -53,7 +56,7 @@ The download menu is realized in MOD01 as part of the asset view.
 
 When a user chooses an asset from the asset list, MOD02 supplies this module with the necessary data to generate the nameplate. The required data format by MOD02 is the following.
 
-```
+```js
 {
   "idShort": "AAS_Type_CD55B20_50",
   "id": "www.example.com/ids/aas/7031_8082_3022_7912",
@@ -141,7 +144,6 @@ The nameplate needs to meet the following requirements according to the mentione
   - test pressure with date, response pressure of the safety device
   - fluid group
 
-
 # 5 Design
 The design of the nameplate is inspired by the examples given in the IEC 63365 standard. This includes the qr-code being oriented on the right side of the nameplate. The marking images are distributed underneath the qr-code. On the nameplate, there is space to display a maximum 7 marking images. If the amount of marking exceeds this, all marking names and additional information are saved in the qr-code and can be scanned any time.
 
@@ -158,6 +160,7 @@ Due to the fact, that the standards are under continues advancement, a breaking 
 
 # 6 Implementation
 The concrete implementation of the nameplate generation is separated into 3 parts which can be found at `APPLICATION/src/NameplateGeneration`:
+
 1. NameplateGenerator
 2. NameplateSupplier
 3. DataTransformer
@@ -172,9 +175,10 @@ This JavaScript class supplies a lot of functionalities needed by the previously
 This JavaScript class provides numerous supportive functions for the nameplate generation. One of them is the separation of the markings from the rest of the supplied data. This is used for easier handling throughout the other two components mentioned above.
 
 # 7 Module Tests
-## 7.1 Module Test Plan
-## 7.2 Module Test Report
 
+## 7.1 Module Test Plan
+
+## 7.2 Module Test Report
 
 # 8 Summary
 This module is generating the nameplate supplying a large functionality of the Nameplate Generator as a whole. It supports the IEC 63365 standard. Being separated from the data acquisition, this module can generate nameplates with any form of data supply module as long as the given data format is used.
