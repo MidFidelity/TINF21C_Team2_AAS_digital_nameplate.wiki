@@ -38,7 +38,7 @@ To access the nameplate generator as a user, the requirements are:
 - a state-of-the-art browser, e.g. Firefox or Edge
 
 ## 2.2 Installation Process
-The nameplate generator is a single-page application with no backend. For installation, only the frontend needs to be served to the user. To install the nameplate generator on a server, download the latest release. Unpack the *.zip* file. The operating server needs to serve the *index.html* file on the desired route to the user. The JavaScript files need to be made publicly accessible. If a user now accesses the website through its browser, the nameplate generator is served up and is ready to be used.
+The nameplate generator is a single-page application with no backend. For installation, only the frontend needs to be served to the user. To install the nameplate generator on a server, download all files from `EXECUTABLE` folder. The operating server needs to serve the *index.html* file on the desired route to the user. The JavaScript and CSS files need to be made publicly accessible. If a user now accesses the website through its browser, the nameplate generator is served up and is ready to be used.
 
 # 3 Graphical User Interface
 ## 3.1 Home Page
